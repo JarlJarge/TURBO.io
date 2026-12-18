@@ -212,7 +212,7 @@ drwxr-x---  2 jarl    staff  4096 Dec 17 10:00 private
 
 Read the first column in pieces. The first character is `-` for a file or `d` for a folder. The next three are the owner's permissions, the three after that are the group's, and the last three are for everyone else.
 
-So `notes.txt` is `rw-` for jarl who can read and change it, `r--` for the staff group who can only read it, and `r--` for everyone else who can also only read it. The `private` folder is `rwx` for george, `r-x` for staff who can look inside but can't change anything, and `---` for everyone else who are shut out.
+So `notes.txt` is `rw-` for jarl who can read and change it, `r--` for the staff group who can only read it, and `r--` for everyone else who can also only read it. The `private` folder is `rwx` for jarl, `r-x` for staff who can look inside but can't change anything, and `---` for everyone else who are shut out.
 
 ### The numbers
 

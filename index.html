@@ -335,7 +335,7 @@ getent passwd | wc -l     <span class="cm"># how many users exist, most of them 
 drwxr-x---  2 jarl    staff  4096 Dec 17 10:00 private
 </code></pre>
 <p>Read the first column in pieces. The first character is <code>-</code> for a file or <code>d</code> for a folder. The next three are the owner's permissions, the three after that are the group's, and the last three are for everyone else.</p>
-<p>So <code>notes.txt</code> is <code>rw-</code> for jarl who can read and change it, <code>r--</code> for the staff group who can only read it, and <code>r--</code> for everyone else who can also only read it. The <code>private</code> folder is <code>rwx</code> for george, <code>r-x</code> for staff who can look inside but can't change anything, and <code>---</code> for everyone else who are shut out.</p>
+<p>So <code>notes.txt</code> is <code>rw-</code> for jarl who can read and change it, <code>r--</code> for the staff group who can only read it, and <code>r--</code> for everyone else who can also only read it. The <code>private</code> folder is <code>rwx</code> for jarl, <code>r-x</code> for staff who can look inside but can't change anything, and <code>---</code> for everyone else who are shut out.</p>
 <h3 id="s2-the-numbers">The numbers</h3>
 <p>People also write permissions as three digits. Read is worth 4, write is 2 and execute is 1, and you add them up for each set.</p>
 <div class="table-wrap"><table>
