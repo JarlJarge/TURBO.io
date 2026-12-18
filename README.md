@@ -4,7 +4,7 @@
 
 **Read it as a web page:** https://jarljarge.github.io/TURBO.io/
 
-This is for anyone tired of nonsense costing you money, time and grief. There is a better way. It's my way. I pity no fool who don't use the best tool! Now listen up.
+This is for anyone tired of nonsense costing you money, time, and grief. There is a better way. It's my way. I pity no fool who don't use the best tool! Now listen up.
 
 Maybe you're tired of Windows spying on you, failing on you, or running like molasses down a frozen mountainside. Maybe you've got a beautiful MacBook Pro with plenty of RAM, a great processor and a gorgeous screen that Apple has stopped sending security updates to.
 
