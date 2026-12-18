@@ -10,7 +10,7 @@ Maybe you're tired of Windows spying on you, failing on you, or running like mol
 
 This is all you need to get started, whether you're a home user, a power user, a small business, or one of those cats or dogs that has evolved to hear memory module frequency fluctuations and knows your system is suboptimal.
 
-I wrote the Linux guide I wish someone had handed me when I started. You copy a command, paste it and watch it work, and then I tell you why it worked.
+I wrote the Linux guide I wish someone had handed me when I started wondering if DOS was the end all be all in my early youth. You copy a command, paste it and watch it work, and then I tell you why it worked.
 
 It covers a daily desktop, a small server, and running a small business on free software. I've spent a career in DevOps, technology and operations change management, so I know where to go and what you can skip.
 
