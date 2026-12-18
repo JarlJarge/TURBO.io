@@ -331,8 +331,8 @@ getent passwd | wc -l     <span class="cm"># how many users exist, most of them 
 </tbody>
 </table></div>
 <p>Run <code>ls -l</code> and you'll see them.</p>
-<pre><code>-rw-r--r--  1 george  staff  1200 Dec 17 10:00 notes.txt
-drwxr-x---  2 george  staff  4096 Dec 17 10:00 private
+<pre><code>-rw-r--r--  1 jarl    staff  1200 Dec 17 10:00 notes.txt
+drwxr-x---  2 jarl    staff  4096 Dec 17 10:00 private
 </code></pre>
 <p>Read the first column in pieces. The first character is <code>-</code> for a file or <code>d</code> for a folder. The next three are the owner's permissions, the three after that are the group's, and the last three are for everyone else.</p>
 <p>So <code>notes.txt</code> is <code>rw-</code> for jarl who can read and change it, <code>r--</code> for the staff group who can only read it, and <code>r--</code> for everyone else who can also only read it. The <code>private</code> folder is <code>rwx</code> for george, <code>r-x</code> for staff who can look inside but can't change anything, and <code>---</code> for everyone else who are shut out.</p>

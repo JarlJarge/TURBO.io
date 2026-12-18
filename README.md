@@ -206,8 +206,8 @@ Each set is made of three switches.
 Run `ls -l` and you'll see them.
 
 ```
--rw-r--r--  1 george  staff  1200 Dec 17 10:00 notes.txt
-drwxr-x---  2 george  staff  4096 Dec 17 10:00 private
+-rw-r--r--  1 jarl    staff  1200 Dec 17 10:00 notes.txt
+drwxr-x---  2 jarl    staff  4096 Dec 17 10:00 private
 ```
 
 Read the first column in pieces. The first character is `-` for a file or `d` for a folder. The next three are the owner's permissions, the three after that are the group's, and the last three are for everyone else.
