@@ -1,0 +1,1794 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Nothing on this page loads from another site. No trackers, cookies or analytics. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="An Essential No Nonsense Guide to Linux, Privacy, Security, and a single dash of AI">
+<title>Jarl Jarge&#x27;s TurboLinux for All</title>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to the guide</a>
+
+<header class="topbar">
+  <button id="menu-btn" type="button" aria-controls="sidebar" aria-expanded="false">Menu</button>
+  <span class="topbar-title">Jarl Jarge&#x27;s TurboLinux for All</span>
+</header>
+
+<aside id="sidebar" aria-label="Sections">
+  <div class="brand">
+    <p class="brand-kicker">Jarl Jarge's 2027</p>
+    <p class="brand-name">TurboLinux <span>for</span> All</p>
+    <p class="brand-tag">An Essential No Nonsense Guide to Linux, Privacy, Security, and a single dash of AI</p>
+  </div>
+  <nav>
+    <ol>
+<li><a href="#start" data-target="start"><span class="num">&bull;</span>Start here</a></li>
+<li><a href="#s1" data-target="s1"><span class="num">1</span>Windows, macOS and Linux compared</a></li>
+<li><a href="#s2" data-target="s2"><span class="num">2</span>From bare metal to you: the kernel, root, user space and permissions</a></li>
+<li><a href="#s3" data-target="s3"><span class="num">3</span>Read what you paste: how commands are written</a></li>
+<li><a href="#s4" data-target="s4"><span class="num">4</span>Desktop setup (Fedora)</a></li>
+<li><a href="#s5" data-target="s5"><span class="num">5</span>Omarchy, become hackerman just like on TV!</a></li>
+<li><a href="#s6" data-target="s6"><span class="num">6</span>Privacy</a></li>
+<li><a href="#s7" data-target="s7"><span class="num">7</span>AI on Linux: local models, frontier models and coding assistants</a></li>
+<li><a href="#s8" data-target="s8"><span class="num">8</span>Network-wide DNS filtering with Pi-hole</a></li>
+<li><a href="#s9" data-target="s9"><span class="num">9</span>Server setup (Ubuntu)</a></li>
+<li><a href="#s10" data-target="s10"><span class="num">10</span>Remote access with Tailscale and RustDesk</a></li>
+<li><a href="#s11" data-target="s11"><span class="num">11</span>Git, Docker and Kubernetes in plain words</a></li>
+<li><a href="#s12" data-target="s12"><span class="num">12</span>Programming languages in plain words: C, Rust, Python, Node.js</a></li>
+<li><a href="#s13" data-target="s13"><span class="num">13</span>Hands-on hardware to learn with</a></li>
+<li><a href="#s14" data-target="s14"><span class="num">14</span>Small business use cases with Claude and FOSS</a></li>
+<li><a href="#s15" data-target="s15"><span class="num">15</span>Troubleshooting</a></li>
+<li><a href="#s16" data-target="s16"><span class="num">16</span>Checklists</a></li>
+<li><a href="#s17" data-target="s17"><span class="num">17</span>Further reading</a></li>
+    </ol>
+  </nav>
+  <div class="tools">
+    <button id="expand-btn" type="button" aria-pressed="false">Open all sections</button>
+    <a href="https://github.com/JarlJarge/TURBO.io" rel="noopener noreferrer">Source on GitHub</a>
+  </div>
+</aside>
+
+<main id="content">
+  <img class="banner" src="assets/banner.svg" alt="Jarl Jarge&#x27;s TurboLinux for All: An Essential No Nonsense Guide to Linux, Privacy, Security, and a single dash of AI" width="1200" height="400">
+  <p class="hint">Pick a section from the menu. It opens here and the one you were reading folds away.</p>
+<details class="panel" id="start" open>
+<summary><span class="num">Start</span><span class="ttl">Start here</span></summary>
+<div class="body">
+<p>This is for anyone tired of nonsense costing you money, time and grief. There is a better way. It's my way. I pity no fool who don't use the best tool! Now listen up.</p>
+<p>Maybe you're tired of Windows spying on you, failing on you, or running like molasses down a frozen mountainside. Maybe you've got a beautiful MacBook Pro with plenty of RAM, a great processor and a gorgeous screen that Apple has stopped sending security updates to.</p>
+<p>This is all you need to get started, whether you're a home user, a power user, a small business, or one of those cats or dogs that has evolved to hear memory module frequency fluctuations and knows your system is suboptimal.</p>
+<p>I wrote the Linux guide I wish someone had handed me when I started. You copy a command, paste it and watch it work, and then I tell you why it worked.</p>
+<p>It covers a daily desktop, a small server, and running a small business on free software. I've spent a career in DevOps, technology and operations change management, so I know where to go and what you can skip.</p>
+<p>You don't have to read it in order and you don't need to know how to code. Jump to whatever solves today's problem. Back up first and there's nothing in here you can't undo.</p>
+<h3>Why should I listen to this Bozo, you may ask yourself?</h3>
+<p>Because I care about four things, and every section in here serves at least one of them.</p>
+<ul>
+<li><strong>Personal liberty.</strong> Your computer should do what you tell it and nothing else. No account you're forced to make, no data sent home, no updates that install when someone else decides, and code you're allowed to read. The privacy, permissions, Pi-hole and remote access sections are all about that.</li>
+<li><strong>Maximum utility.</strong> Get everything out of what you already have. Nearly everything a small business pays for per seat has a free open-source version, and once you add AI one person can set up what used to take a department.</li>
+<li><strong>Ending toxic throwaway culture.</strong> Most computers get thrown out because the software stopped being supported and not because the hardware stopped working. Linux will keep a ten year old laptop patched and useful, a used ThinkPad beats most new machines for the money, and a multimeter fixes more than a credit card does.</li>
+<li><strong>"Misc."</strong> The stuff that's just fun. Omarchy, mesh radios, a pocket computer you program yourself. You don't need a reason.</li>
+</ul>
+<p>When I say AI I mean coding assistants plus both kinds of model. Free local ones that run on the machine you already own, and a frontier one (I use Claude) as air support for the hard jobs. Section 7 covers all of it.</p>
+<p>How this guide works:</p>
+<ul>
+<li>Copy and paste beats clicking around. Every step goes straight into a terminal.</li>
+<li>Use what Linux already comes with before installing more.</li>
+<li>Keep every setup small enough that you can read it and know what it does.</li>
+<li>After every change, run a command that proves it worked.</li>
+</ul>
+<p>If you've never used a terminal, it's a text box that does what you type. You open it, paste the command and press Enter. When a command starts with <code>sudo</code> it's asking to run as the administrator so it will ask for your password.</p>
+<p>Written for Fedora (desktop) and Ubuntu 24.04 LTS (server). Anywhere you see <code>example.com</code>, <code>USER</code> or <code>SERVER_IP</code>, swap in your own.</p>
+</div>
+</details>
+
+<details class="panel" id="s1">
+<summary><span class="num">1</span><span class="ttl">Windows, macOS and Linux compared</span></summary>
+<div class="body">
+<p>One chart, five columns. Linux comes in flavours called distributions ("distros"). These three suit different people.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>Windows 11</th>
+<th>macOS</th>
+<th>Arch Linux</th>
+<th>Debian</th>
+<th>Fedora</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Cost of the system</strong></td>
+<td>Paid license, usually hidden in the PC price</td>
+<td>Free, but only with Apple hardware</td>
+<td>Free</td>
+<td>Free</td>
+<td>Free</td>
+</tr>
+<tr>
+<td><strong>Runs on hardware you already own</strong></td>
+<td>Only if it meets the TPM and CPU requirements, so many working PCs are excluded</td>
+<td>Apple computers only</td>
+<td>Almost any PC</td>
+<td>Almost any PC, including very old ones</td>
+<td>Almost any PC from the last 10+ years</td>
+</tr>
+<tr>
+<td><strong>When the vendor stops supporting your machine</strong></td>
+<td>You're told to buy a new one</td>
+<td>You're told to buy a new one</td>
+<td>Nothing happens and it keeps updating</td>
+<td>Nothing happens and it keeps updating</td>
+<td>Nothing happens and it keeps updating</td>
+</tr>
+<tr>
+<td><strong>Can you read the source code</strong></td>
+<td>No</td>
+<td>Small parts only</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td><strong>Data sent to the vendor by default</strong></td>
+<td>Yes, and it can't be fully turned off on Home editions</td>
+<td>Some, mostly optional</td>
+<td>None</td>
+<td>None</td>
+<td>None</td>
+</tr>
+<tr>
+<td><strong>Ads and upsells in the system</strong></td>
+<td>Yes</td>
+<td>Prompts for Apple's paid services</td>
+<td>None</td>
+<td>None</td>
+<td>None</td>
+</tr>
+<tr>
+<td><strong>Account required to use it</strong></td>
+<td>Microsoft account pushed hard at setup</td>
+<td>Apple account needed for most features</td>
+<td>No</td>
+<td>No</td>
+<td>No</td>
+</tr>
+<tr>
+<td><strong>Who decides when updates install</strong></td>
+<td>Microsoft, with limited delay options</td>
+<td>You, mostly</td>
+<td>You</td>
+<td>You</td>
+<td>You</td>
+</tr>
+<tr>
+<td><strong>Installing software</strong></td>
+<td>Download installers from websites, or a store</td>
+<td>App Store or downloads</td>
+<td>One command (<code>pacman</code>), plus a huge community collection</td>
+<td>One command (<code>apt</code>), very large tested collection</td>
+<td>One command (<code>dnf</code>), large and current collection</td>
+</tr>
+<tr>
+<td><strong>How new the software is</strong></td>
+<td>Vendor's schedule</td>
+<td>Vendor's schedule</td>
+<td>Newest, continuously (rolling)</td>
+<td>Older but very well tested</td>
+<td>Recent, new release about every six months</td>
+</tr>
+<tr>
+<td><strong>Stability</strong></td>
+<td>Good</td>
+<td>Very good</td>
+<td>Good if you read before updating</td>
+<td>Excellent, the default for servers</td>
+<td>Very good</td>
+</tr>
+<tr>
+<td><strong>Effort to set up</strong></td>
+<td>Low</td>
+<td>Lowest</td>
+<td>High, you build it piece by piece</td>
+<td>Low</td>
+<td>Low</td>
+</tr>
+<tr>
+<td><strong>Server use</strong></td>
+<td>Paid server editions and per-user licenses</td>
+<td>Not a server system</td>
+<td>Possible, uncommon</td>
+<td>The standard choice</td>
+<td>Good, its relatives run much of enterprise Linux</td>
+</tr>
+<tr>
+<td><strong>Virtual machines built in</strong></td>
+<td>Hyper-V on Pro editions only</td>
+<td>Basic framework, third-party apps for the rest</td>
+<td>KVM, free</td>
+<td>KVM, free</td>
+<td>KVM, free</td>
+</tr>
+<tr>
+<td><strong>Best for</strong></td>
+<td>Windows-only business apps and games with anti-cheat</td>
+<td>Creative suites and people already on Apple devices</td>
+<td>Learners who want to understand every part</td>
+<td>Servers, old hardware, set-and-forget machines</td>
+<td>Daily desktop and development work</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="s1-where-windows-and-macos-are-still-the-better-tool">Where Windows and macOS are still the better tool</h3>
+<p>Linux isn't the answer to everything and I'm not going to pretend it is. These are the real gaps.</p>
+<ul>
+<li>Some commercial software has no Linux version: Adobe's suite, desktop Microsoft Office with every feature, some accounting and industry packages.</li>
+<li>Some games with kernel-level anti-cheat refuse to run on Linux.</li>
+<li>A new laptop's fingerprint reader, webcam or sleep behaviour sometimes needs fixing on Linux and just works on the system it shipped with.</li>
+<li>Macs are well built, and their hardware and software are tuned for each other.</li>
+</ul>
+<p>The usual fix is one KVM virtual machine running Windows for the single app that needs it (see further reading), with everything else on Linux.</p>
+<h3 id="s1-why-linux-and-foss-are-the-better-value">Why Linux and FOSS are the better value</h3>
+<ul>
+<li>The machine lasts as long as the hardware does. Support doesn't end because a vendor wants a sale. A PC that can't run Windows 11 runs Debian or Fedora for years more. That's money kept and e-waste avoided.</li>
+<li>No per-seat cost, at any size. The tenth computer and the hundredth cost the same as the first: nothing. The same holds for the server software, the database, the firewall, the remote desktop and the virtual machines in this guide.</li>
+<li>You can check what it does. The code is public. There's no hidden data collection or ads, and no feature gets removed by a remote update.</li>
+<li>Skills carry over. The commands in this guide work on a laptop, a Raspberry Pi, a cloud server and most of the internet's infrastructure. Time spent learning isn't lost when a vendor redesigns a menu.</li>
+<li>Nobody can take it away. There's no license key to expire, no account to get locked out of and no subscription that stops the software working.</li>
+</ul>
+<h3 id="s1-picking-a-distribution">Picking a distribution</h3>
+<ul>
+<li>New to Linux, want it to work today, use <strong>Fedora</strong></li>
+<li>A server, an old machine, or something that must run untouched for years, use <strong>Debian</strong></li>
+<li>Want to learn how the whole system fits together, use <strong>Arch</strong>, on a spare machine first</li>
+</ul>
+<p>Ubuntu, used for the server sections of this guide, is built on Debian and uses the same commands.</p>
+</div>
+</details>
+
+<details class="panel" id="s2">
+<summary><span class="num">2</span><span class="ttl">From bare metal to you: the kernel, root, user space and permissions</span></summary>
+<div class="body">
+<p>A computer is a stack of layers and each one only talks to the layer next to it. Once you can picture the stack most of Linux stops being mysterious, because every error message is one layer telling you no.</p>
+<p><img loading="lazy" alt="The layers of a computer from hardware up to you, with the kernel between user space and the hardware" src="assets/stack.svg" /></p>
+<h3 id="s2-what-happens-when-you-press-the-power-button">What happens when you press the power button</h3>
+<ol>
+<li>The hardware is the physical machine, which people call bare metal. On its own it does nothing.</li>
+<li>Firmware is a small program stored on a chip on the motherboard. It's called UEFI on anything recent and BIOS on older machines. It checks that the memory and disks are there and then looks for something to boot.</li>
+<li>The bootloader is what it finds. On most Linux systems that's GRUB, the menu you see for a couple of seconds at startup. Its whole job is to load the kernel into memory and hand over control.</li>
+<li>The kernel takes over the machine. It finds every piece of hardware, loads drivers for them and mounts your disk.</li>
+<li>The kernel starts exactly one program, which is systemd, and systemd starts everything else like networking, sound, the login screen and any servers you've installed.</li>
+<li>You log in and get a desktop or a terminal, and now you're running programs as yourself.</li>
+</ol>
+<p>You can look at each layer from the terminal.</p>
+<pre><code class="language-bash">uname -r                  <span class="cm"># which kernel you're running</span>
+ps -p 1 -o comm=          <span class="cm"># process number 1, should say systemd</span>
+systemd-analyze           <span class="cm"># how long firmware, bootloader, kernel and services each took</span>
+systemctl --failed        <span class="cm"># any service that didn't start</span>
+lsblk                     <span class="cm"># the disks the kernel found</span>
+sudo dmesg | tail -20     <span class="cm"># the kernel's own log</span>
+</code></pre>
+<h3 id="s2-the-kernel">The kernel</h3>
+<p>The kernel is the core of the operating system. When people say Linux, strictly speaking they mean the kernel, and everything else on top is other free software packaged with it.</p>
+<p>It's the only program allowed to touch hardware. It does four jobs. It shares the CPU between every running program so they all get a turn, it hands out memory and keeps programs out of each other's memory, it reads and writes the disks, and it talks to every device through drivers.</p>
+<p>No normal program can read the disk or send a network packet on its own. It has to ask the kernel, and that request is called a system call. The kernel checks whether the program is allowed and then either does it or refuses. That check is where permissions are enforced, which is why they can't be skipped.</p>
+<h3 id="s2-kernel-space-and-user-space">Kernel space and user space</h3>
+<p>These are the two sides of the line in the diagram.</p>
+<p>Kernel space is where the kernel and its drivers run with full control of the machine. A bug here can crash the whole computer.</p>
+<p>User space is where everything else runs, including your browser, your terminal, the desktop and system services. A program in user space is boxed in. It can only see its own memory and has to ask the kernel for anything outside it. When a program crashes in user space it dies alone and the rest of the system carries on, and that separation is a big part of why Linux servers stay up for years.</p>
+<p>User space doesn't mean things owned by your user. Programs run by root are in user space too. The line is about what the processor allows the code to do, and who's logged in is a separate question.</p>
+<h3 id="s2-root">Root</h3>
+<p>Root is the administrator account. It exists on every Linux system, its user number is 0, and the kernel skips most permission checks for it. Root can read any file, stop any program, install anything and erase the disk.</p>
+<p>Root is still in user space. It can't touch hardware directly any more than you can, but when root asks the kernel for something the kernel almost always says yes.</p>
+<p>That's why you don't log in as root for daily work. Every program you start gets the powers of whoever started it, so a mistake or a bad download as root can damage the whole system, and the same mistake as a normal user can only damage that user's files.</p>
+<h3 id="s2-sudo">sudo</h3>
+<p><code>sudo</code> runs one command as root and then drops back to being you. It asks for your own password, checks that you're on the list of people allowed to use it, and writes what you ran to the log.</p>
+<pre><code class="language-bash">whoami                    <span class="cm"># your username</span>
+sudo whoami               <span class="cm"># prints root, for this one command only</span>
+sudo -l                   <span class="cm"># what you're allowed to run with sudo</span>
+</code></pre>
+<p>On Fedora the people allowed to use sudo are in a group called <code>wheel</code>, and on Ubuntu and Debian the group is called <code>sudo</code>.</p>
+<p>Type <code>sudo</code> in front of a command when it changes the system, like installing software or editing files under <code>/etc</code>. Leave it off for anything in your own home folder. If you find yourself putting <code>sudo</code> in front of a command to make an error go away, stop and read the error first, because it's usually telling you something true.</p>
+<h3 id="s2-users-and-groups">Users and groups</h3>
+<p>Every person and every service gets its own user. Your web server runs as its own user and so does your database, so if one of them gets broken into the attacker gets that one user's access and not the whole machine.</p>
+<p>A group is a list of users. Groups are how you give several people the same access without making them share an account.</p>
+<pre><code class="language-bash">id                        <span class="cm"># your user, your number and your groups</span>
+groups                    <span class="cm"># just the groups</span>
+getent passwd | wc -l     <span class="cm"># how many users exist, most of them are services</span>
+</code></pre>
+<h3 id="s2-file-permissions">File permissions</h3>
+<p><img loading="lazy" alt="How to read a permission string: type, owner, group and everyone else, and the numbers they add up to" src="assets/permissions.svg" /></p>
+<p>Every file and folder has an owner, a group, and three sets of permissions. One set is for the owner, one is for the group, and one is for everybody else.</p>
+<p>Each set is made of three switches.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Letter</th>
+<th>On a file</th>
+<th>On a folder</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>r</code> read</td>
+<td>Look at the contents</td>
+<td>List what's inside</td>
+</tr>
+<tr>
+<td><code>w</code> write</td>
+<td>Change the contents</td>
+<td>Add, rename and delete things inside</td>
+</tr>
+<tr>
+<td><code>x</code> execute</td>
+<td>Run it as a program</td>
+<td>Go into it</td>
+</tr>
+</tbody>
+</table></div>
+<p>Run <code>ls -l</code> and you'll see them.</p>
+<pre><code>-rw-r--r--  1 george  staff  1200 Dec 17 10:00 notes.txt
+drwxr-x---  2 george  staff  4096 Dec 17 10:00 private
+</code></pre>
+<p>Read the first column in pieces. The first character is <code>-</code> for a file or <code>d</code> for a folder. The next three are the owner's permissions, the three after that are the group's, and the last three are for everyone else.</p>
+<p>So <code>notes.txt</code> is <code>rw-</code> for jarl who can read and change it, <code>r--</code> for the staff group who can only read it, and <code>r--</code> for everyone else who can also only read it. The <code>private</code> folder is <code>rwx</code> for george, <code>r-x</code> for staff who can look inside but can't change anything, and <code>---</code> for everyone else who are shut out.</p>
+<h3 id="s2-the-numbers">The numbers</h3>
+<p>People also write permissions as three digits. Read is worth 4, write is 2 and execute is 1, and you add them up for each set.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Number</th>
+<th>Means</th>
+<th>Use it for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>644</code></td>
+<td>Owner reads and writes, everyone else reads</td>
+<td>Normal files</td>
+</tr>
+<tr>
+<td><code>600</code></td>
+<td>Owner reads and writes, nobody else gets anything</td>
+<td>Private files like SSH keys</td>
+</tr>
+<tr>
+<td><code>755</code></td>
+<td>Owner does everything, everyone else can read and run</td>
+<td>Programs, scripts and normal folders</td>
+</tr>
+<tr>
+<td><code>700</code></td>
+<td>Owner does everything, nobody else gets anything</td>
+<td>Private folders</td>
+</tr>
+</tbody>
+</table></div>
+<p>If a guide tells you to use <code>777</code>, that gives everyone on the machine full control of the file. It makes the error go away and it's nearly always the wrong fix.</p>
+<h3 id="s2-changing-them">Changing them</h3>
+<pre><code class="language-bash">chmod 600 secrets.txt          <span class="cm"># only I can read or change this</span>
+chmod +x backup.sh             <span class="cm"># make a script runnable</span>
+chmod -R go-w shared/          <span class="cm"># take write access away from group and others, whole folder</span>
+sudo chown jarl:staff file   <span class="cm"># change the owner and the group</span>
+</code></pre>
+<p>A script you just wrote won't run until you give it <code>x</code>. That's deliberate. Linux doesn't run a file just because of its name, so a download can't execute itself.</p>
+<h3 id="s2-where-things-live">Where things live</h3>
+<p>Permissions make more sense once you know who owns what.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Path</th>
+<th>What's there</th>
+<th>Who can change it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/home/you</code></td>
+<td>Your files and your settings</td>
+<td>You</td>
+</tr>
+<tr>
+<td><code>/etc</code></td>
+<td>System settings</td>
+<td>Root</td>
+</tr>
+<tr>
+<td><code>/usr</code> and <code>/bin</code></td>
+<td>Installed programs</td>
+<td>Root</td>
+</tr>
+<tr>
+<td><code>/var</code></td>
+<td>Logs, databases and website files</td>
+<td>Root and the services that own them</td>
+</tr>
+<tr>
+<td><code>/tmp</code></td>
+<td>Scratch space, wiped on reboot</td>
+<td>Anyone</td>
+</tr>
+<tr>
+<td><code>/root</code></td>
+<td>Root's own home folder</td>
+<td>Root</td>
+</tr>
+<tr>
+<td><code>/boot</code></td>
+<td>The kernel and the bootloader</td>
+<td>Root</td>
+</tr>
+<tr>
+<td><code>/dev</code></td>
+<td>Hardware, shown as files</td>
+<td>Root, and groups for specific devices</td>
+</tr>
+</tbody>
+</table></div>
+<p>That last row explains a step from section 13. The serial port for a Meshtastic board shows up as a file in <code>/dev</code> owned by the <code>dialout</code> group, so adding yourself to that group is what lets you talk to the board without sudo.</p>
+<h3 id="s2-reading-permission-denied">Reading "Permission denied"</h3>
+<p>When you see it, work through it in this order.</p>
+<pre><code class="language-bash">ls -l thefile             <span class="cm"># who owns it and what are the permissions</span>
+id                        <span class="cm"># who am I and what groups am I in</span>
+ls -ld thefolder          <span class="cm"># do I have x on the folder it's in</span>
+</code></pre>
+<p>Nearly every time the answer is one of four things. You aren't the owner, you aren't in the group, the folder above it is closed to you, or it's a system file and the command needs sudo.</p>
+<p>On Fedora there's one more layer called SELinux, and on Ubuntu a similar one called AppArmor. They add rules on top of normal permissions, so a web server can be stopped from reading your home folder even when the file permissions would allow it. If the permissions look right and it's still denied, that's where to look next.</p>
+<h3 id="s2-the-short-version">The short version</h3>
+<ul>
+<li>Hardware does the work, and the kernel is the only software that touches it.</li>
+<li>Everything else runs in user space and has to ask the kernel.</li>
+<li>The kernel says yes or no based on which user is asking and what the file's permissions are.</li>
+<li>Root gets a yes to almost everything, which is why you borrow it with sudo one command at a time.</li>
+<li>Every file has an owner, a group and read, write and execute switches for owner, group and everyone else.</li>
+</ul>
+</div>
+</details>
+
+<details class="panel" id="s3">
+<summary><span class="num">3</span><span class="ttl">Read what you paste: how commands are written</span></summary>
+<div class="body">
+<p>Copy and paste gets you started, but I don't want you pasting things you can't read. Every command in this guide follows the same few rules, and once you know them you can look at a line and tell what it's about to do before you press Enter. That's when you start to understand the power you wield through your keyboard.</p>
+<p><img loading="lazy" alt="The parts of a command: sudo, the program, what to do, an option and the target, and two commands joined by a pipe" src="assets/command.svg" /></p>
+<h3 id="s3-the-shape-of-a-command">The shape of a command</h3>
+<p>Nearly every command is the same three things in the same order. First the program, then options that change how it behaves, then the thing you want it to work on.</p>
+<pre><code class="language-bash">ls -l /etc
+</code></pre>
+<p><code>ls</code> is the program and it lists files. <code>-l</code> is an option that asks for the long, detailed version. <code>/etc</code> is the folder to list. Spaces separate the pieces, which is why a file name with a space in it needs quotes around it.</p>
+<h3 id="s3-options">Options</h3>
+<p>Options start with a dash and come in two styles that mean the same thing.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Style</th>
+<th>Example</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Short</td>
+<td><code>-y</code></td>
+<td>One dash and one letter</td>
+</tr>
+<tr>
+<td>Long</td>
+<td><code>--refresh</code></td>
+<td>Two dashes and a whole word, easier to read</td>
+</tr>
+<tr>
+<td>Combined</td>
+<td><code>-tlnp</code></td>
+<td>Several short ones squeezed together, the same as <code>-t -l -n -p</code></td>
+</tr>
+<tr>
+<td>With a value</td>
+<td><code>-p 8080:80</code> or <code>--name web</code></td>
+<td>The option is followed by what to set it to</td>
+</tr>
+</tbody>
+</table></div>
+<p>So <code>sudo dnf upgrade --refresh -y</code> reads as run the package manager as administrator, upgrade everything, refresh the list of what's available first, and answer yes when it asks.</p>
+<h3 id="s3-paths">Paths</h3>
+<p>A path is the address of a file or folder.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>You see</th>
+<th>It means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/</code></td>
+<td>The very top of the system</td>
+</tr>
+<tr>
+<td><code>/etc/ssh/sshd_config</code></td>
+<td>A full address, starting from the top</td>
+</tr>
+<tr>
+<td><code>~</code></td>
+<td>Your home folder</td>
+</tr>
+<tr>
+<td><code>.</code></td>
+<td>The folder you're in right now</td>
+</tr>
+<tr>
+<td><code>..</code></td>
+<td>The folder one level up</td>
+</tr>
+<tr>
+<td><code>notes/todo.txt</code></td>
+<td>No slash at the front, so it starts from where you are</td>
+</tr>
+</tbody>
+</table></div>
+<p>Three commands cover getting around.</p>
+<pre><code class="language-bash">pwd              <span class="cm"># where am I</span>
+ls               <span class="cm"># what's here</span>
+cd Documents     <span class="cm"># go into Documents, and plain cd takes you home</span>
+</code></pre>
+<h3 id="s3-the-symbols">The symbols</h3>
+<p>These are the characters that trip people up, and they're where most of the power is.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>What it does</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>|</code></td>
+<td>Pipe. Sends the output of the left command into the right one</td>
+<td><code>ss -tlnp | grep 443</code></td>
+</tr>
+<tr>
+<td><code>&gt;</code></td>
+<td>Writes output to a file and <strong>replaces</strong> what was there</td>
+<td><code>ls &gt; files.txt</code></td>
+</tr>
+<tr>
+<td><code>&gt;&gt;</code></td>
+<td>Adds output to the end of a file</td>
+<td><code>echo "done" &gt;&gt; log.txt</code></td>
+</tr>
+<tr>
+<td><code>&amp;&amp;</code></td>
+<td>Runs the next command only if the first one worked</td>
+<td><code>sshd -t &amp;&amp; systemctl reload ssh</code></td>
+</tr>
+<tr>
+<td><code>;</code></td>
+<td>Runs the next command no matter what</td>
+<td><code>cd /tmp ; ls</code></td>
+</tr>
+<tr>
+<td><code>*</code></td>
+<td>Wildcard, matches anything</td>
+<td><code>ls *.pdf</code></td>
+</tr>
+<tr>
+<td><code>$NAME</code></td>
+<td>A variable, replaced with its value</td>
+<td><code>echo $HOME</code></td>
+</tr>
+<tr>
+<td><code>$( )</code></td>
+<td>Runs the command inside and drops its output in place</td>
+<td><code>echo "Today is $(date)"</code></td>
+</tr>
+<tr>
+<td><code>#</code></td>
+<td>Comment. Everything after it is a note for you and gets ignored</td>
+<td><code>ls -l   # long list</code></td>
+</tr>
+<tr>
+<td><code>\</code> at the end of a line</td>
+<td>The command continues on the next line</td>
+<td>Used to keep long commands readable</td>
+</tr>
+<tr>
+<td><code>&amp;</code> at the end</td>
+<td>Runs it in the background and gives you the prompt back</td>
+<td><code>long-job &amp;</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>The <code>&amp;&amp;</code> is why you see it all over this guide. <code>sshd -t &amp;&amp; systemctl reload ssh</code> means test the SSH config, and reload SSH only if the test passed, so a typo can't take the server down.</p>
+<h3 id="s3-quotes">Quotes</h3>
+<ul>
+<li>Double quotes keep spaces together and still fill in variables, so <code>echo "Home is $HOME"</code> prints your real home folder.</li>
+<li>Single quotes keep everything exactly as typed, so <code>echo 'Home is $HOME'</code> prints the dollar sign and the word.</li>
+<li>No quotes means the shell splits on every space, which is how <code>rm my file.txt</code> ends up trying to delete two files called <code>my</code> and <code>file.txt</code>.</li>
+</ul>
+<h3 id="s3-the-block-that-writes-a-file">The block that writes a file</h3>
+<p>You'll see this pattern in the server and AI sections and it looks strange the first time.</p>
+<pre><code class="language-bash">sudo tee /etc/example.conf &gt; /dev/null &lt;&lt;'EOF'
+Setting one
+Setting two
+EOF
+</code></pre>
+<p>Everything between the two <code>EOF</code> markers gets written into the file named on the first line. <code>tee</code> is the program doing the writing, <code>sudo</code> is there because the file belongs to the system, and <code>&gt; /dev/null</code> throws away the copy <code>tee</code> would otherwise print on screen. <code>/dev/null</code> is the system's bin, and anything sent there disappears.</p>
+<p>The closing <code>EOF</code> has to sit on a line by itself. If the text you're writing happens to contain a line that says <code>EOF</code>, the block ends early and the shell tries to run the rest of your text as commands. It's an easy mistake to make, so pick a different marker word when it could clash.</p>
+<h3 id="s3-asking-a-command-what-it-does">Asking a command what it does</h3>
+<p>You never have to guess. Every program explains itself.</p>
+<pre><code class="language-bash">ls --help           <span class="cm"># short summary of the options</span>
+man ls              <span class="cm"># the full manual, press q to leave</span>
+type ls             <span class="cm"># what will actually run when I type this</span>
+which python        <span class="cm"># where the program lives</span>
+</code></pre>
+<p>When a guide hands you a command with options you don't recognise, look the options up before you run it. It takes thirty seconds and it's how you learn the system by using it.</p>
+<h3 id="s3-keys-worth-knowing">Keys worth knowing</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Key</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Tab</code></td>
+<td>Finishes the file or command name for you. Press it twice to see the choices</td>
+</tr>
+<tr>
+<td>Up arrow</td>
+<td>Brings back the last command</td>
+</tr>
+<tr>
+<td><code>Ctrl + R</code></td>
+<td>Search your command history by typing part of it</td>
+</tr>
+<tr>
+<td><code>Ctrl + C</code></td>
+<td>Stop whatever is running</td>
+</tr>
+<tr>
+<td><code>Ctrl + L</code></td>
+<td>Clear the screen</td>
+</tr>
+<tr>
+<td><code>Ctrl + D</code></td>
+<td>Log out or close the terminal</td>
+</tr>
+<tr>
+<td><code>Ctrl + Shift + V</code></td>
+<td>Paste into the terminal. Plain <code>Ctrl + V</code> doesn't work there</td>
+</tr>
+</tbody>
+</table></div>
+<p>Use Tab constantly. It saves typing, and if Tab won't complete a name the name is wrong, so you find the typo before you press Enter.</p>
+<h3 id="s3-lines-to-slow-down-for">Lines to slow down for</h3>
+<p>Read these twice when you see them, in this guide or anywhere else.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>You see</th>
+<th>Why to slow down</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>rm -rf</code></td>
+<td>Deletes a folder and everything in it with no bin and no undo. Check the path</td>
+</tr>
+<tr>
+<td><code>sudo</code> in front of anything</td>
+<td>It now has the power to change the whole system</td>
+</tr>
+<tr>
+<td><code>&gt;</code> pointing at a file you care about</td>
+<td>It empties the file first</td>
+</tr>
+<tr>
+<td><code>curl ... | sh</code> or <code>| bash</code></td>
+<td>Downloads a script and runs it unseen. Download it and read it first, like this guide does</td>
+</tr>
+<tr>
+<td><code>dd</code></td>
+<td>Writes straight to a disk. The wrong disk name erases it</td>
+</tr>
+<tr>
+<td><code>chmod 777</code></td>
+<td>Gives everyone full control. It's almost never the right fix</td>
+</tr>
+<tr>
+<td>A command you can't read at all</td>
+<td>Look up each part with <code>--help</code>, or ask an AI model to explain it piece by piece, before you run it</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="s3-try-reading-one">Try reading one</h3>
+<p>Here's a line from the server section.</p>
+<pre><code class="language-bash">sudo sshd -T | grep -Ei '^(passwordauth|kbdinter|permitroot)'
+</code></pre>
+<p>Left of the pipe, run <code>sshd</code> as administrator with <code>-T</code>, which prints every setting it's using. Right of the pipe, <code>grep</code> keeps only the lines that match the pattern in quotes, <code>-E</code> lets the pattern use the <code>|</code> inside the quotes to mean "or", and <code>-i</code> ignores capital letters. So the whole line asks the SSH server for its settings and shows only the three about passwords and root. You just read it.</p>
+</div>
+</details>
+
+<details class="panel" id="s4">
+<summary><span class="num">4</span><span class="ttl">Desktop setup (Fedora)</span></summary>
+<div class="body">
+<h3 id="s4-no-spare-machine-so-buy-a-used-thinkpad">No spare machine, so buy a used ThinkPad</h3>
+<p>If you need a computer for this, don't buy new. Companies lease business laptops by the thousand and dump them after three or four years, so there's a steady supply of well built machines selling for a fraction of what they cost. The Lenovo ThinkPad T series is the one I'd point anyone to.</p>
+<p>They're built for offices that drop them, so the cases and hinges hold up, and the keyboards are some of the best ever put on a laptop. Lenovo publishes the repair manual for every model, the bottom comes off with a screwdriver, and batteries, keyboards, screens and fans are cheap and easy to find. Lenovo certifies a lot of them for Linux and sends firmware updates through Linux's own update tool, so everything tends to work the first time you boot.</p>
+<p>The <strong>T480s</strong> is where I'd start. It has an 8th generation Intel processor, which was the first of these thin laptops with four cores and is still plenty for everyday work, coding, a couple of virtual machines and a small local AI model. It's light at around 1.3 kg, charges over USB-C, has Thunderbolt and takes a fast NVMe drive. The battery is inside but you can replace it once the back cover is off.</p>
+<p>Here's how the family lines up.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Model</th>
+<th>Year</th>
+<th>Why you'd pick it</th>
+<th>Watch for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>T480s</td>
+<td>2018</td>
+<td>Thin, light, cheap, and enough power for most people</td>
+<td>Part of the memory is soldered, with one open slot</td>
+</tr>
+<tr>
+<td>T480</td>
+<td>2018</td>
+<td>Two memory slots and a battery you can swap without opening it</td>
+<td>Thicker and heavier</td>
+</tr>
+<tr>
+<td>T490 and T490s</td>
+<td>2019</td>
+<td>A little newer and slimmer, better screens</td>
+<td>Less upgradeable, and the T490s has no memory slot at all</td>
+</tr>
+<tr>
+<td>T14 and T14s Gen 1 and 2</td>
+<td>2020 to 2021</td>
+<td>AMD Ryzen versions are much faster and run cooler</td>
+<td>Costs more, and memory is partly or fully soldered</td>
+</tr>
+</tbody>
+</table></div>
+<p>Because some of the memory is soldered on the thin models, buy the amount you need up front. On a T480s that means asking the seller how the RAM is split between the soldered part and the slot.</p>
+<p>What to look for in a listing:</p>
+<ul>
+<li>16 GB of RAM. 8 GB works but you'll feel it.</li>
+<li>A 1920x1080 IPS screen. Skip anything listed as 1366x768.</li>
+<li>An SSD of any size, since swapping in a bigger one is a ten minute job.</li>
+<li>No BIOS or supervisor password. Ex-corporate laptops sometimes come locked and that lock is very hard to remove, so ask before you pay.</li>
+<li>A return window, because condition varies a lot.</li>
+</ul>
+<p>When it arrives, boot the Linux USB stick from the next step and check it over before the return window closes.</p>
+<pre><code class="language-bash">upower -i $(upower -e | grep BAT) | grep -E 'capacity|energy-full'   <span class="cm"># battery health, under 70% means plan on a new one</span>
+sudo dnf install -y smartmontools &amp;&amp; sudo smartctl -a /dev/nvme0n1 | grep -E 'Percentage Used|Data Units Written'   <span class="cm"># SSD wear</span>
+sudo fwupdmgr refresh &amp;&amp; sudo fwupdmgr get-updates                   <span class="cm"># firmware updates from Lenovo</span>
+</code></pre>
+<p>Prices move around, but a good T480s is one of the cheapest ways into a capable Linux machine and a newer T14 costs a bit more for a lot more speed. If you want to go cheaper still, the older T470 and T460 can't officially run Windows 11, which is why they sell for almost nothing, and Linux runs on them fine.</p>
+<h3 id="s4-getting-linux-onto-the-machine">Getting Linux onto the machine</h3>
+<p>You can try Linux without changing anything on the computer you have now, so there's nothing to be nervous about.</p>
+<ol>
+<li>Copy anything you care about to an external drive first.</li>
+<li>On your current Windows or Mac machine, download Fedora Media Writer from <a href="https://fedoraproject.org/workstation/download" rel="noopener noreferrer">fedoraproject.org</a>, plug in a USB stick of 8 GB or more and let it write Fedora Workstation to the stick. This erases the stick.</li>
+<li>Restart with the stick plugged in and open the boot menu. That's usually F12, F9 or Esc on a PC, and holding Option on an Intel Mac.</li>
+<li>Choose the option to start Fedora. It runs from the stick and your disk isn't touched. Check that Wi-Fi, sound, the trackpad and screen brightness all work.</li>
+<li>When you're happy, click the installer and tick the box to encrypt the disk. Installing over the whole disk erases Windows or macOS, which is why step 1 comes first.</li>
+</ol>
+<p>If you're not ready to wipe your main computer, start with the old one in the closet. That's the machine Linux is best at rescuing anyway.</p>
+<p>Intel MacBooks run Linux well. Macs with Apple's own chips (M1 and later) need a separate project called Asahi Linux, and not everything works on them yet, so check their site before you try.</p>
+<h3 id="s4-update-first">Update first</h3>
+<pre><code class="language-bash">sudo dnf upgrade --refresh -y
+</code></pre>
+<p>If it updated the kernel, reboot when you get a minute.</p>
+<h3 id="s4-check-the-basics">Check the basics</h3>
+<pre><code class="language-bash">lsblk -f                       <span class="cm"># look for crypto_LUKS = disk is encrypted</span>
+sudo firewall-cmd --state      <span class="cm"># should print &quot;running&quot;</span>
+sudo firewall-cmd --list-all   <span class="cm"># what is allowed in</span>
+</code></pre>
+<p>If it isn't encrypted the clean fix is a reinstall with the encryption box ticked. Back up first.</p>
+<h3 id="s4-ssh-key">SSH key</h3>
+<p>An SSH key is how you log in to servers without a password. Make one per machine and put a passphrase on it.</p>
+<pre><code class="language-bash">ssh-keygen -t ed25519 -C &quot;USER-laptop&quot;
+cat ~/.ssh/id_ed25519.pub      <span class="cm"># the public half, safe to share</span>
+</code></pre>
+<p>The file without <code>.pub</code> is the private half. That one never leaves this machine.</p>
+<h3 id="s4-editor-vs-code-from-microsoft-s-repo">Editor: VS Code from Microsoft's repo</h3>
+<pre><code class="language-bash">sudo rpm --import https://packages.microsoft.com/keys/microsoft.asc
+
+echo -e &quot;[code]\nname=Visual Studio Code\nbaseurl=https://packages.microsoft.com/yumrepos/vscode\nenabled=1\nautorefresh=1\ntype=rpm-md\ngpgcheck=1\ngpgkey=https://packages.microsoft.com/keys/microsoft.asc&quot; | sudo tee /etc/yum.repos.d/vscode.repo &gt; /dev/null
+
+sudo dnf install -y code
+code --version
+</code></pre>
+<p>Extensions install from the terminal too:</p>
+<pre><code class="language-bash">code --install-extension PUBLISHER.EXTENSION
+</code></pre>
+<h3 id="s4-python-work-always-a-virtual-environment">Python work: always a virtual environment</h3>
+<p>Don't <code>pip install</code> straight into the system. Give each project its own sandbox instead.</p>
+<pre><code class="language-bash">mkdir -p ~/projects/myproject &amp;&amp; cd ~/projects/myproject
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -U pip
+</code></pre>
+<p><code>deactivate</code> leaves it. Deleting the <code>.venv</code> folder removes everything it installed.</p>
+<h3 id="s4-backups">Backups</h3>
+<p>Restore one file from every backup you make so you know it works.</p>
+<pre><code class="language-bash"><span class="cm"># copy home to an external drive, mirror deletions</span>
+rsync -a --delete --exclude='.cache' ~/ /run/media/$USER/BACKUP/home/
+
+<span class="cm"># test: pull one file back and compare</span>
+diff ~/Documents/somefile /run/media/$USER/BACKUP/home/Documents/somefile
+</code></pre>
+<p>Encrypt the external drive (LUKS, in GNOME Disks or <code>cryptsetup</code>).</p>
+</div>
+</details>
+
+<details class="panel" id="s5">
+<summary><span class="num">5</span><span class="ttl">Omarchy, become hackerman just like on TV!</span></summary>
+<div class="body">
+<p>Want to look cool in front of babes or chads? From Plasma power to hackerman's tower is easier than most are willing to admit.</p>
+<p>I absolutely love this one. Omarchy is the setup you've seen in screenshots and assumed took someone a month of config files. Dark screen, windows that snap into a perfect grid on their own, everything driven from the keyboard, the whole machine changing colour with one shortcut. It's made by David Heinemeier Hansson, the guy behind Ruby on Rails, and it gives you that whole look finished and working out of the box.</p>
+<p>Under the hood it's Arch Linux with a tiling window manager called Hyprland on top. Tiling means windows never overlap. You open a second program and the screen splits in two, you open a third and it splits again, and you move between them with the keyboard. It feels strange for about an hour and then a normal desktop starts to feel like pushing papers around a table.</p>
+<p>I've put it right after the desktop section on purpose. If section 4 was your first day on Linux, stay on Fedora for a while and come back. If you're comfortable in a terminal and you want your computer to feel like yours, this is the fun part.</p>
+<h3 id="s5-what-you-get">What you get</h3>
+<ul>
+<li>A finished desktop from a short install. You write the ISO to a USB stick, answer five questions and it does the rest, including full disk encryption.</li>
+<li>A long list of built-in themes, and a theme changes the terminal, the top bar, the notifications and the wallpaper together.</li>
+<li>A developer setup already in place, with a terminal, Neovim as the editor, Docker, Git tools and a way to install programming languages from a menu.</li>
+<li>AI agents wired in. It supports Claude Code among others, and current versions can run local models, so it lines up with section 7 of this guide.</li>
+<li>A Windows virtual machine you can set up from the menu with a shared clipboard and folder, which covers the one app that won't run on Linux.</li>
+<li>Gaming through Steam.</li>
+</ul>
+<h3 id="s5-try-it-before-you-commit">Try it before you commit</h3>
+<p>You don't have to wipe anything to see if you like it. The Omarchy site has an app for Mac and one for Windows that run it in a window, plus a version that streams to your browser. Spend ten minutes there first. If the keyboard-only style annoys you, that's a fair answer and Fedora is still a great daily driver.</p>
+<h3 id="s5-installing-it">Installing it</h3>
+<ol>
+<li>Back up first, same as section 4.</li>
+<li>Download the ISO from <a href="https://omarchy.org" rel="noopener noreferrer">omarchy.org</a> and write it to a USB stick the same way you wrote the Fedora one.</li>
+<li>Turn off Secure Boot in the firmware settings before you boot the stick. The Omarchy manual says the install won't work with it on.</li>
+<li>Boot the stick, answer the questions and pick the drive. On a recent machine it's done in a couple of minutes.</li>
+</ol>
+<p>It installs to a whole disk or alongside another system. If this is your first go I'd put it on a spare machine, and a used ThinkPad from section 4 is a good fit.</p>
+<h3 id="s5-the-first-hour">The first hour</h3>
+<p>When it first starts you can't do much with the mouse, and that's by design. These get you moving.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Keys</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Super + Alt + Space</code></td>
+<td>Opens the Omarchy menu, where almost everything lives</td>
+</tr>
+<tr>
+<td><code>Super + Ctrl + Shift + Space</code></td>
+<td>Theme picker</td>
+</tr>
+<tr>
+<td><code>Super + W</code></td>
+<td>Close the current window</td>
+</tr>
+</tbody>
+</table></div>
+<p><code>Super</code> is the Windows key. Hotkeys have shifted between versions, so open the hotkey page in the manual on your phone for the first day and keep it next to you.</p>
+<h3 id="s5-what-to-know-going-in">What to know going in</h3>
+<ul>
+<li>It's Arch underneath, so it's a rolling release (see the chart in section 1). You get new software fast, and you should update regularly and read what an update is about to do.</li>
+<li>It's opinionated. Someone has made the choices for you and they're good ones, but if you want a mouse-first desktop this isn't it.</li>
+<li>It moves quickly. What I describe here is the version out in December 2026, so trust the manual over me on details.</li>
+<li>Everything else in this guide still applies. Permissions, privacy, backups, Tailscale and Git all work the same, and only the package commands change, since Arch uses <code>pacman</code> where Fedora uses <code>dnf</code>.</li>
+</ul>
+<p>Links: <a href="https://omarchy.org" rel="noopener noreferrer">omarchy.org</a> · <a href="https://learn.omacom.io/2/the-omarchy-manual" rel="noopener noreferrer">The Omarchy Manual</a></p>
+</div>
+</details>
+
+<details class="panel" id="s6">
+<summary><span class="num">6</span><span class="ttl">Privacy</span></summary>
+<div class="body">
+<p>What I mean by privacy is fewer copies of your stuff sitting in fewer places where fewer people can read it. If you only do the first two or three things in this section you're already in better shape than most.</p>
+<h3 id="s6-disk-and-device">Disk and device</h3>
+<ul>
+<li>Full-disk encryption on every laptop and every backup drive.</li>
+<li>Lock screen on a short timer. <code>Super+L</code> when you stand up.</li>
+<li>Separate user accounts for separate people. No shared logins.</li>
+</ul>
+<h3 id="s6-passwords-and-keys">Passwords and keys</h3>
+<ul>
+<li>One password manager database, encrypted, with a long passphrase. KeePassXC is in every major distro's repo:</li>
+</ul>
+<p><code>bash
+  sudo dnf install -y keepassxc     # Fedora
+  sudo apt install -y keepassxc     # Ubuntu</code></p>
+<ul>
+<li>The database file can sit in a synced folder. The passphrase never does.</li>
+<li>SSH private keys stay on the machine that made them. A new machine gets a new key.</li>
+<li>Two-factor on every account that offers it. Shared inboxes can't hold a second factor, so use a group address that forwards to named people instead.</li>
+</ul>
+<h3 id="s6-files-you-share">Files you share</h3>
+<p>Photos, PDFs and office files carry metadata: author, device, location, edit history.</p>
+<pre><code class="language-bash">sudo dnf install -y mat2
+mat2 --show report.pdf      <span class="cm"># see what is in there</span>
+mat2 report.pdf             <span class="cm"># writes report.cleaned.pdf</span>
+</code></pre>
+<h3 id="s6-network">Network</h3>
+<ul>
+<li>Leave the firewall on. Desktop Linux needs no inbound ports.</li>
+<li>Encrypted DNS with what the system already has:</li>
+</ul>
+<p><code>bash
+  sudo mkdir -p /etc/systemd/resolved.conf.d
+  sudo tee /etc/systemd/resolved.conf.d/dot.conf &gt; /dev/null &lt;&lt;'EOF'
+  [Resolve]
+  DNS=RESOLVER_IP#RESOLVER_HOSTNAME
+  DNSOverTLS=yes
+  EOF
+  sudo systemctl restart systemd-resolved
+  resolvectl status | grep -i 'DNSOverTLS|DNS Server'</code></p>
+<p>Use a resolver you have chosen on purpose.</p>
+<h3 id="s6-git-and-code">Git and code</h3>
+<ul>
+<li>Secrets never go in a repository, public or private. Use environment variables or a file listed in <code>.gitignore</code>.</li>
+<li>Before the first push of any repo:</li>
+</ul>
+<p><code>bash
+  git log -p | grep -inE 'api[_-]?key|secret|token|password' | head</code></p>
+<ul>
+<li>A key that was ever committed or published is burned. Rotate it, because deleting the commit isn't enough.</li>
+<li>Web-facing files (site themes, front-end JavaScript) are public downloads. An admin credential placed there is exposed to everyone.</li>
+</ul>
+<h3 id="s6-ai-tools">AI tools</h3>
+<ul>
+<li>Before pasting anything into a cloud AI tool, ask whether you would email it to a vendor. Customer lists, payroll, health and banking details usually fail that test.</li>
+<li>Strip names and account numbers first, or use a local model for that job (section 7).</li>
+<li>Give an AI agent the narrowest access that does the task: read-only where possible, one folder, one mailbox. Tokens issued for an agent belong to the company account, not a personal one.</li>
+<li>Review what a connector can do before turning it on, and turn it off when the task ends.</li>
+</ul>
+<h3 id="s6-publishing-anything-including-this-guide">Publishing anything (including this guide)</h3>
+<p>Scrub before posting: IP addresses, hostnames, usernames, provider account IDs, key fingerprints, internal names. Replace them with placeholders.</p>
+</div>
+</details>
+
+<details class="panel" id="s7">
+<summary><span class="num">7</span><span class="ttl">AI on Linux: local models, frontier models and coding assistants</span></summary>
+<div class="body">
+<p>When I say AI in this guide I mean three things. A local model that runs on your own computer for free, a frontier model you rent from a company (I use Claude), and a coding assistant that plugs either one into your terminal or editor so it can do the work with you.</p>
+<p>You can have free AI running in a few commands on the machine you already own, and it doesn't need to be a beast. If you do have a strong rig, put it to work, and keep a Claude subscription as air support for the jobs a local model can't handle.</p>
+<p><img loading="lazy" alt="Local model versus frontier model, the coding assistant for each, and what size model your memory can run" src="assets/ai.svg" /></p>
+<h3 id="s7-local-and-frontier-what-s-the-difference">Local and frontier, what's the difference</h3>
+<p>A local model is a file you download once. It runs on your hardware, works with the internet unplugged, costs nothing per question and nothing you type leaves the machine. It's smaller, so it's slower and makes more mistakes, and it's best at summarising, rewording, drafting, explaining a command or an error, and small scripts.</p>
+<p>A frontier model is the biggest and smartest kind, and it lives in a company's data centre because nobody's desk can hold it. You pay a subscription and your text goes to them. It handles the hard stuff, like a long document, a multi-step job, a whole codebase, or anything where a wrong answer costs you.</p>
+<p>I use both. Local covers the everyday and the private, and Claude covers the hard.</p>
+<h3 id="s7-what-your-machine-can-run">What your machine can run</h3>
+<p>Memory is what matters. A model has to fit in RAM, or in the graphics card's memory if you have one, with room left over.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Your machine</th>
+<th>What to expect</th>
+<th>A model to start with (December 2026)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>8 GB RAM, no graphics card</td>
+<td>Usable chat and short summaries, a little slow</td>
+<td><code>qwen3.5:4b</code> or the lighter <code>phi4-mini</code></td>
+</tr>
+<tr>
+<td>16 GB RAM, no graphics card</td>
+<td>The sweet spot without a GPU, good for daily use</td>
+<td><code>qwen3.5:9b</code></td>
+</tr>
+<tr>
+<td>Graphics card with 12 to 16 GB</td>
+<td>Fast, and good enough to code with</td>
+<td>A model in the 9B to 14B range</td>
+</tr>
+<tr>
+<td>Graphics card with 24 GB or more</td>
+<td>Close to the paid tools on everyday work</td>
+<td>A model in the 26B to 32B range</td>
+</tr>
+</tbody>
+</table></div>
+<p>The number with a B is billions of parameters, which is roughly the size of the model's brain. Bigger is smarter and needs more memory. Model names go stale within months, so check the Ollama library for what's current before you download.</p>
+<h3 id="s7-three-ways-to-run-a-local-model">Three ways to run a local model</h3>
+<p>You need a program to load the model and talk to it. These are the three worth knowing, and they all use the same model files.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Program</th>
+<th>What it is</th>
+<th>Pick it when</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LM Studio</td>
+<td>A desktop app with a built-in model browser and a chat window. You search for a model, click download and start typing</td>
+<td>You want it working in a few clicks and you like seeing your options</td>
+</tr>
+<tr>
+<td>Ollama</td>
+<td>An open-source command line tool that downloads and runs models and stays out of the way</td>
+<td>You're comfortable in a terminal, or you want other programs like a coding assistant to use the model</td>
+</tr>
+<tr>
+<td>llama.cpp</td>
+<td>The open-source engine that does the real work underneath the other two</td>
+<td>You want full control, the newest features first, or to squeeze the most out of odd hardware</td>
+</tr>
+</tbody>
+</table></div>
+<p>For a good time every time, LM Studio is my go-to. It tells you up front which models will fit your machine, which saves a lot of guessing.</p>
+<p>One thing to know since this is a free software guide. LM Studio costs nothing to use, at home or at work, but the app itself isn't open source. The engine inside it is llama.cpp, which is. If everything on your machine has to be open source, use Ollama or llama.cpp.</p>
+<p>On Linux, LM Studio comes as a single file called an AppImage. Download it from <a href="https://lmstudio.ai" rel="noopener noreferrer">lmstudio.ai</a>, then make it runnable and start it.</p>
+<pre><code class="language-bash">cd ~/Downloads
+chmod +x LM-Studio-*.AppImage
+./LM-Studio-*.AppImage
+</code></pre>
+<h3 id="s7-ollama-in-three-commands">Ollama in three commands</h3>
+<p>Ollama is an open-source program that downloads and runs models. Same habit as the rest of this guide, download the installer and skim it before you run it.</p>
+<pre><code class="language-bash">curl -fsSL https://ollama.com/install.sh -o ollama-install.sh
+less ollama-install.sh
+sh ollama-install.sh
+</code></pre>
+<p>Then pick a model from the table and talk to it. The first run downloads it, and after that it starts in seconds.</p>
+<pre><code class="language-bash">ollama run qwen3.5:4b
+</code></pre>
+<p>Type a question and press Enter. <code>/bye</code> gets you out. A few more commands you'll use:</p>
+<pre><code class="language-bash">ollama list            <span class="cm"># models you have</span>
+ollama ps              <span class="cm"># what's loaded, and whether it's on the GPU or CPU</span>
+ollama rm MODEL        <span class="cm"># delete one to free disk space</span>
+</code></pre>
+<p>Ollama listens on <code>127.0.0.1:11434</code>, which means only this machine can reach it. Leave it that way. If you want it from your phone or another computer, go through Tailscale (section 10) and never open that port to the internet. Ollama also offers hosted cloud models now, so if privacy is the reason you're here, make sure the model you picked is a local one.</p>
+<h3 id="s7-coding-assistants">Coding assistants</h3>
+<p>A coding assistant is a model that can read your files and run commands, with your permission, where a chat window can only talk. This is where AI gets useful for people who don't code, because you describe the job and it writes the script, runs it, reads the error and fixes it.</p>
+<p><strong>The frontier one is Claude Code.</strong> It runs in your terminal, reads the project folder you start it in, and asks before it changes anything. You sign in with your Claude subscription.</p>
+<pre><code class="language-bash">curl -fsSL https://claude.ai/install.sh -o claude-install.sh
+less claude-install.sh
+bash claude-install.sh
+
+cd ~/projects/myproject
+claude
+</code></pre>
+<p>Start it inside a project folder that's under Git (section 11) so every change it makes is one command away from being undone.</p>
+<p><strong>The free local one is Continue plus Ollama.</strong> Continue is an open-source extension for VS Code that talks to the model Ollama is running, so nothing leaves your machine and there's no bill.</p>
+<pre><code class="language-bash">code --install-extension continue.continue
+mkdir -p ~/.continue
+cat &gt; ~/.continue/config.yaml &lt;&lt;'CFG'
+name: Local
+version: 1.0.0
+schema: v1
+models:
+  - name: Local model
+    provider: ollama
+    model: qwen3.5:4b
+    roles:
+      - chat
+      - edit
+      - apply
+CFG
+</code></pre>
+<p>Open VS Code, click the Continue icon in the sidebar and ask it something about the file you have open. Turn off anonymous telemetry in Continue's settings if you want it fully local.</p>
+<h3 id="s7-how-i-split-the-work">How I split the work</h3>
+<ul>
+<li>Anything with customer names, payroll, health or banking details goes to the local model.</li>
+<li>Quick questions like "what does this command do" or "reword this email" go to the local model because it's free and right there.</li>
+<li>Building a tool, fixing something across many files, reading a long contract or planning a migration goes to Claude.</li>
+<li>When the local model gives me an answer I'm not sure about, I ask Claude to check it.</li>
+<li>When I'm offline or the service is down, the local model is still there.</li>
+</ul>
+<h3 id="s7-what-to-expect">What to expect</h3>
+<ul>
+<li>A small local model will get things wrong and say them confidently. Check anything that matters, and run commands it suggests only after you've read them.</li>
+<li>On a laptop with no graphics card it types slower than you read. That's normal.</li>
+<li>A bigger model on too little memory is worse than a smaller one that fits. If it crawls, drop down a size.</li>
+<li>Neither kind replaces reading the output. The assistant types and you're still the one who signs off.</li>
+</ul>
+<p>Links: <a href="https://docs.ollama.com/linux" rel="noopener noreferrer">Ollama on Linux</a> · <a href="https://code.claude.com/docs/en/setup" rel="noopener noreferrer">Claude Code setup</a> · <a href="https://github.com/continuedev/continue" rel="noopener noreferrer">Continue</a></p>
+</div>
+</details>
+
+<details class="panel" id="s8">
+<summary><span class="num">8</span><span class="ttl">Network-wide DNS filtering with Pi-hole</span></summary>
+<div class="body">
+<p>Pi-hole is a DNS server you run yourself. Every device on the network asks it where a domain lives, and ad, tracker and known-malware domains get no answer. One box covers phones, TVs and laptops with nothing installed on them.</p>
+<p>It needs almost nothing: an old PC, a Raspberry Pi, or a small virtual machine. Despite the name, it doesn't have to be a Pi.</p>
+<h3 id="s8-before-you-start">Before you start</h3>
+<ul>
+<li>A machine on your <strong>local network</strong> running a supported, maintained release of Debian, Ubuntu, Fedora or Raspberry Pi OS.</li>
+<li>A fixed IP address for it. Reserve one in the router's DHCP settings. Called <code>PIHOLE_IP</code> below.</li>
+<li>Never run this on a public server with port 53 open. An open DNS resolver gets abused within hours.</li>
+</ul>
+<p>Check that nothing already holds port 53:</p>
+<pre><code class="language-bash">sudo ss -lntup | grep ':53 '
+</code></pre>
+<p>On Ubuntu, <code>systemd-resolved</code> listening on <code>127.0.0.53</code> is expected and doesn't block the install.</p>
+<h3 id="s8-install">Install</h3>
+<p>Download the installer, skim it, then run it. Running a script straight off the internet without looking is how people get burned.</p>
+<pre><code class="language-bash">wget -O basic-install.sh https://install.pi-hole.net
+less basic-install.sh
+sudo bash basic-install.sh
+</code></pre>
+<p>The installer asks for an upstream DNS provider. Pick one on purpose: it sees every domain that isn't blocked.</p>
+<h3 id="s8-set-the-admin-password-and-check-status">Set the admin password and check status</h3>
+<pre><code class="language-bash">sudo pihole setpassword
+pihole status
+pihole version
+</code></pre>
+<p>The web interface is at <code>http://PIHOLE_IP/admin</code>. Current versions serve it from the Pi-hole service itself, with no separate web server.</p>
+<h3 id="s8-firewall-local-network-only">Firewall: local network only</h3>
+<p>Replace <code>192.168.1.0/24</code> with your subnet.</p>
+<pre><code class="language-bash">sudo ufw allow from 192.168.1.0/24 to any port 53
+sudo ufw allow from 192.168.1.0/24 to any port 80 proto tcp
+sudo ufw allow from 192.168.1.0/24 to any port 443 proto tcp
+sudo ufw status numbered
+</code></pre>
+<p>Don't forward port 53 or the admin ports from the router to the internet.</p>
+<h3 id="s8-test-before-switching-the-network">Test before switching the network</h3>
+<p>From another machine:</p>
+<pre><code class="language-bash">dig @PIHOLE_IP example.com +short          <span class="cm"># expect a real address</span>
+dig @PIHOLE_IP doubleclick.net +short      <span class="cm"># expect 0.0.0.0</span>
+</code></pre>
+<h3 id="s8-point-the-network-at-it">Point the network at it</h3>
+<p>In the router's DHCP settings, set the DNS server to <code>PIHOLE_IP</code> and nothing else. A second public DNS server listed beside it lets devices skip the filter. Reconnect a device and confirm:</p>
+<pre><code class="language-bash">resolvectl status | grep 'DNS Servers'
+</code></pre>
+<p>If the Pi-hole box goes down, the network loses DNS. Either keep the old router setting written down, or run a second Pi-hole and list both.</p>
+<h3 id="s8-day-to-day">Day-to-day</h3>
+<pre><code class="language-bash">pihole -q example.com      <span class="cm"># is this domain on a list, and which one</span>
+pihole -t                  <span class="cm"># live query log</span>
+pihole -g                  <span class="cm"># refresh blocklists</span>
+sudo pihole -up            <span class="cm"># update Pi-hole</span>
+</code></pre>
+<p>When a site breaks, find the blocked domain with <code>pihole -t</code>, then allow that one domain in the web interface. Don't disable blocking for the whole network.</p>
+<h3 id="s8-privacy-and-business-notes">Privacy and business notes</h3>
+<ul>
+<li>The query log is a browsing history for everyone on the network. In the web interface settings, lower the privacy level so it stores no client names or domains you don't need, and keep the log retention short.</li>
+<li>At a business, tell staff the filter exists and what it records. Put it in the acceptable-use policy.</li>
+<li>Lock the admin page behind a strong password and keep it off guest Wi-Fi.</li>
+<li>Treat blocklists as a first layer. They don't replace updates, a firewall, or 2FA.</li>
+</ul>
+<p>Full documentation: <a href="https://docs.pi-hole.net/" rel="noopener noreferrer">docs.pi-hole.net</a></p>
+</div>
+</details>
+
+<details class="panel" id="s9">
+<summary><span class="num">9</span><span class="ttl">Server setup (Ubuntu)</span></summary>
+<div class="body">
+<p>This section sets up a small rented server (a VPS) that only lets you in with your key, serves a website over HTTPS and shows nothing else to the internet.</p>
+<h3 id="s9-order-matters">Order matters</h3>
+<ol>
+<li>Add your public key to the server.</li>
+<li>Confirm you can log in with the key.</li>
+<li>Only then turn off passwords.</li>
+</ol>
+<p>Keep your provider's web console open in a tab the whole time. If you lock yourself out, that's your way back in. Everybody locks themselves out once.</p>
+<h3 id="s9-add-the-key-and-test">Add the key and test</h3>
+<pre><code class="language-bash">ssh-copy-id USER@SERVER_IP
+ssh USER@SERVER_IP             <span class="cm"># must work without the account password</span>
+</code></pre>
+<h3 id="s9-key-only-ssh">Key-only SSH</h3>
+<p>We add one small file and leave the main config alone, so it's easy to undo.</p>
+<pre><code class="language-bash">sudo tee /etc/ssh/sshd_config.d/00-keyonly.conf &gt; /dev/null &lt;&lt;'EOF'
+PasswordAuthentication no
+KbdInteractiveAuthentication no
+PermitRootLogin prohibit-password
+EOF
+
+sudo sshd -t &amp;&amp; sudo systemctl reload ssh
+sudo sshd -T | grep -Ei '^(passwordauth|kbdinter|permitroot)'
+</code></pre>
+<p>The last line must show <code>no</code>, <code>no</code>, <code>prohibit-password</code>. The file starts with <code>00-</code> because sshd uses the first value it reads.</p>
+<h3 id="s9-firewall">Firewall</h3>
+<p>Two layers if your provider has a panel firewall: the provider's, and <code>ufw</code> on the server. Same rules in both.</p>
+<pre><code class="language-bash">sudo ufw default deny incoming
+sudo ufw default allow outgoing
+sudo ufw limit 22/tcp          <span class="cm"># rate-limits repeated SSH attempts</span>
+sudo ufw allow 80/tcp
+sudo ufw allow 443/tcp
+sudo ufw enable
+sudo ufw status verbose
+</code></pre>
+<p>That leaves 22 open for you, 80 and 443 open for the website and everything else shut.</p>
+<h3 id="s9-admin-panels-and-desktops-go-through-an-ssh-tunnel">Admin panels and desktops go through an SSH tunnel</h3>
+<p>Don't open a port for an admin panel, a database, or a remote desktop. Don't allowlist your home IP either: it changes, and a firewall rule checks where traffic comes from, not who you're. A tunnel uses your SSH key instead.</p>
+<pre><code class="language-bash"><span class="cm"># admin panel that listens on the server's port 8443</span>
+ssh -L 8443:127.0.0.1:8443 USER@SERVER_IP
+<span class="cm"># then browse to https://localhost:8443</span>
+</code></pre>
+<h3 id="s9-optional-xfce-desktop-over-the-tunnel">Optional: XFCE desktop over the tunnel</h3>
+<pre><code class="language-bash">sudo apt update &amp;&amp; sudo apt install -y xfce4 xfce4-goodies xrdp
+echo xfce4-session &gt; ~/.xsession
+sudo sed -i 's/^port=3389/port=tcp:\/\/127.0.0.1:3389/' /etc/xrdp/xrdp.ini
+sudo systemctl restart xrdp
+sudo ss -tlnp | grep 3389      <span class="cm"># must show 127.0.0.1, not 0.0.0.0</span>
+</code></pre>
+<p>From your machine:</p>
+<pre><code class="language-bash">ssh -L 3390:127.0.0.1:3389 USER@SERVER_IP
+</code></pre>
+<p>Point any RDP client at <code>localhost:3390</code>. Log in with a normal user account, not root. RDP uses the account's Linux password, which still works locally even though SSH no longer accepts it.</p>
+<h3 id="s9-a-simple-https-site">A simple HTTPS site</h3>
+<p>Check what is already installed before adding a web server. Many VPS images ship a control panel that already runs nginx and installing a second one causes port conflicts.</p>
+<pre><code class="language-bash">sudo ss -tlnp | grep -E ':80|:443'
+</code></pre>
+<p>If nothing is listening:</p>
+<pre><code class="language-bash">sudo apt install -y nginx certbot python3-certbot-nginx
+echo '&lt;h1&gt;Coming soon&lt;/h1&gt;' | sudo tee /var/www/html/index.html
+sudo certbot --nginx -d example.com
+curl -I https://example.com    <span class="cm"># expect HTTP 200</span>
+</code></pre>
+<p>The domain's DNS A record must point at the server before <code>certbot</code> runs.</p>
+<h3 id="s9-automatic-security-updates">Automatic security updates</h3>
+<pre><code class="language-bash">sudo apt install -y unattended-upgrades
+sudo dpkg-reconfigure -plow unattended-upgrades
+systemctl status unattended-upgrades --no-pager
+</code></pre>
+</div>
+</details>
+
+<details class="panel" id="s10">
+<summary><span class="num">10</span><span class="ttl">Remote access with Tailscale and RustDesk</span></summary>
+<div class="body">
+<p>This is how I get to my own computers from anywhere and see their screens without opening a single port to the internet.</p>
+<ul>
+<li><strong>Tailscale</strong> builds a private network between your devices using WireGuard encryption. Each device gets a private <code>100.x.x.x</code> address that works from any network. No port forwarding, no router changes.</li>
+<li><strong>RustDesk</strong> is open-source remote desktop: see and control another computer's screen. Works on Linux, Windows, macOS, Android and iOS.</li>
+</ul>
+<p>Tailscale is the private road and RustDesk is the car. RustDesk connects straight to the other machine's Tailscale address, so its public relay servers aren't involved and you don't need to host your own.</p>
+<p><img loading="lazy" alt="Two of your devices joined by an encrypted private network with RustDesk running inside it and no ports open to the internet" src="assets/remote.svg" /></p>
+<p>What is and isn't open: RustDesk is open source. Tailscale's Linux client is open source, but the coordination service that introduces your devices to each other is run by the company and closed. If that matters to you, Headscale is an open-source replacement for that service that you run yourself, using the same clients.</p>
+<h3 id="s10-install-tailscale-on-every-machine">Install Tailscale on every machine</h3>
+<p>Same habit as before: download, skim, run.</p>
+<pre><code class="language-bash">curl -fsSL https://tailscale.com/install.sh -o tailscale-install.sh
+less tailscale-install.sh
+sudo sh tailscale-install.sh
+</code></pre>
+<p>Bring it up and sign in through the link it prints:</p>
+<pre><code class="language-bash">sudo tailscale up
+tailscale status           <span class="cm"># every device on your network</span>
+tailscale ip -4            <span class="cm"># this machine's private address</span>
+</code></pre>
+<p>Test from a second device:</p>
+<pre><code class="language-bash">ping -c 3 100.x.x.x
+ssh USER@100.x.x.x
+</code></pre>
+<h3 id="s10-install-rustdesk-on-both-ends">Install RustDesk on both ends</h3>
+<p>Get the package for your system from the official releases page: <a href="https://github.com/rustdesk/rustdesk/releases" rel="noopener noreferrer">github.com/rustdesk/rustdesk/releases</a>.</p>
+<p>On the machine you want to control:</p>
+<ol>
+<li>Open RustDesk, then Settings, then Security. Click to unlock the section.</li>
+<li>Tick <strong>Enable direct IP access</strong>.</li>
+<li>Set a permanent password. Make it long and keep it in the password manager.</li>
+</ol>
+<p>On the machine you're sitting at: type the other machine's Tailscale address (<code>100.x.x.x</code>) into RustDesk's connect box and enter the password.</p>
+<h3 id="s10-lock-it-to-the-private-network">Lock it to the private network</h3>
+<p>Direct IP connections in RustDesk are only safe inside an encrypted network. Allow the RustDesk port on the Tailscale interface and nowhere else.</p>
+<pre><code class="language-bash"><span class="cm"># Ubuntu</span>
+sudo ufw allow in on tailscale0 to any port 21118 proto tcp
+sudo ufw status verbose
+
+<span class="cm"># Fedora</span>
+sudo firewall-cmd --permanent --zone=trusted --add-interface=tailscale0
+sudo firewall-cmd --reload
+</code></pre>
+<p>Never forward port 21118 from a router, and never open it on a public server.</p>
+<h3 id="s10-what-else-this-replaces">What else this replaces</h3>
+<ul>
+<li>The SSH tunnels in section 9: an admin panel bound to localhost is reachable with <code>ssh -L</code> over the Tailscale address, or directly if you bind it to the Tailscale interface.</li>
+<li>A public SSH port: once Tailscale works, a server can accept SSH on <code>tailscale0</code> only. Keep the provider's web console as the way back in before closing port 22 to the world.</li>
+<li>Remote support for family or staff: install both tools once, and you can fix their machine from yours.</li>
+</ul>
+<h3 id="s10-notes">Notes</h3>
+<ul>
+<li>Turn on two-factor for the account you sign in to Tailscale with. That account is the key to every device.</li>
+<li>Remove devices you no longer use from the network.</li>
+<li>On a business network, write down who can reach which machine. Tailscale's access rules can enforce it.</li>
+<li>Remote desktop on Linux Wayland sessions has limits, especially at the login screen. Check RustDesk's documentation for your desktop.</li>
+</ul>
+<p>Links: <a href="https://tailscale.com/docs/install" rel="noopener noreferrer">Tailscale install</a> · <a href="https://tailscale.com/kb/1599/rustdesk" rel="noopener noreferrer">Tailscale + RustDesk walkthrough</a> · <a href="https://rustdesk.com/docs/en/" rel="noopener noreferrer">RustDesk docs</a> · <a href="https://github.com/juanfont/headscale" rel="noopener noreferrer">Headscale</a></p>
+</div>
+</details>
+
+<details class="panel" id="s11">
+<summary><span class="num">11</span><span class="ttl">Git, Docker and Kubernetes in plain words</span></summary>
+<div class="body">
+<p>Three names you'll hear constantly. None of them is as scary as it sounds, and you only need the first one right away.</p>
+<p><img loading="lazy" alt="Git as save points, Docker as a sealed box, Kubernetes keeping copies running across machines" src="assets/git-docker-k8s.svg" /></p>
+<h3 id="s11-git-an-undo-button-with-a-memory">Git: an undo button with a memory</h3>
+<p>Git keeps the full history of a folder. Every time you say "save this point," it takes a snapshot. You can go back to any snapshot, see exactly what changed between two of them, and see who changed it.</p>
+<p>It works like save points in a video game, except you can label each one and you never run out of slots.</p>
+<p>The words people use:</p>
+<ul>
+<li><strong>Repository (repo)</strong>: a folder Git is watching.</li>
+<li><strong>Commit</strong>: one snapshot, with a note saying what you did.</li>
+<li><strong>Branch</strong>: a side copy where you can try something without touching the working version.</li>
+<li><strong>Merge</strong>: bringing a branch's changes back into the main one.</li>
+<li><strong>Clone</strong>: download someone's whole repo, history included.</li>
+<li><strong>Push / pull</strong>: send your snapshots up to a server / bring other people's down.</li>
+<li><strong>GitHub, GitLab</strong>: websites that host repos. Git is the tool and they're where you park it.</li>
+<li><strong>Pull request</strong>: "here are my changes, please look before you merge them."</li>
+</ul>
+<p>The whole daily routine:</p>
+<pre><code class="language-bash">sudo dnf install -y git            <span class="cm"># or: sudo apt install -y git</span>
+git config --global user.name &quot;Your Name&quot;
+git config --global user.email &quot;you@example.com&quot;
+
+mkdir notes &amp;&amp; cd notes
+git init                           <span class="cm"># start watching this folder</span>
+echo &quot;first line&quot; &gt; todo.txt
+git add todo.txt                   <span class="cm"># pick what goes in the snapshot</span>
+git commit -m &quot;Start my todo list&quot; # take the snapshot
+git log --oneline                  <span class="cm"># see the history</span>
+</code></pre>
+<p>If you made a mess you can see what changed or throw it away:</p>
+<pre><code class="language-bash">git status                         <span class="cm"># what's different right now</span>
+git diff                           <span class="cm"># the exact lines</span>
+git restore todo.txt               <span class="cm"># put the file back to the last snapshot</span>
+</code></pre>
+<p>It isn't only for code. It works on config files, documents, this guide and anything else in plain text. It's also why secrets don't belong in a repo. Git remembers everything, including the password you deleted a minute later.</p>
+<h3 id="s11-docker-an-app-packed-with-everything-it-needs">Docker: an app packed with everything it needs</h3>
+<p>Installing software the normal way spreads files across your system, and two apps can fight over the same parts. A container fixes that: the app, plus every library and setting it needs, sealed in one box. The box runs the same on your laptop, your server and someone else's machine.</p>
+<p>It's the same idea as a shipping container. The crane doesn't care what's inside because every box has the same corners, so it moves anywhere.</p>
+<p>The words people use:</p>
+<ul>
+<li><strong>Image</strong>: the packed box, sitting on a shelf. A template.</li>
+<li><strong>Container</strong>: a box that's been opened and is running.</li>
+<li><strong>Dockerfile</strong>: the packing list. A short text file that says how to build an image.</li>
+<li><strong>Registry</strong>: the warehouse images are downloaded from. Docker Hub is the big one.</li>
+<li><strong>Volume</strong>: a folder on your real disk that the container is allowed to use, so your data survives when the container is deleted.</li>
+<li><strong>Port mapping</strong>: connecting a door on your machine to a door on the container.</li>
+<li><strong>Compose</strong>: one file that starts several containers together, like a site and its database.</li>
+</ul>
+<p>It's lighter than the virtual machines from KVM. A VM pretends to be a whole computer with its own operating system. A container shares your system's core and only carries the app. Containers start in a second and VMs take a minute.</p>
+<p>Try it:</p>
+<pre><code class="language-bash">sudo apt install -y docker.io                 <span class="cm"># Ubuntu</span>
+sudo docker run --rm hello-world              <span class="cm"># download, run, clean up</span>
+
+<span class="cm"># a web server on port 8080, serving the current folder</span>
+sudo docker run -d --name web -p 8080:80 -v &quot;$PWD&quot;:/usr/share/nginx/html:ro nginx
+curl -I http://localhost:8080
+
+sudo docker ps                                <span class="cm"># what's running</span>
+sudo docker stop web &amp;&amp; sudo docker rm web    <span class="cm"># stop it and throw the box away</span>
+</code></pre>
+<p>Fedora ships <strong>Podman</strong> instead. Same commands, swap the word <code>docker</code> for <code>podman</code>, and it doesn't need <code>sudo</code>.</p>
+<p>Two things to know before you trust a container:</p>
+<ul>
+<li>An image is someone else's software. Use official images, and check who publishes anything else.</li>
+<li>A container isn't a security wall. Don't run one you wouldn't run as a normal program.</li>
+</ul>
+<h3 id="s11-kubernetes-a-manager-for-lots-of-containers">Kubernetes: a manager for lots of containers</h3>
+<p>Docker runs containers on one machine. Kubernetes (people write "k8s") runs them across many machines and keeps them running. You tell it what you want, "five copies of this app, always," and it makes that true. A machine dies, it starts the missing copies somewhere else. Traffic spikes, it adds more.</p>
+<p>If Docker is the shipping container then Kubernetes is the port, with the cranes, the schedules and someone deciding which ship each box goes on.</p>
+<p>The words people use:</p>
+<ul>
+<li><strong>Cluster</strong>: the whole group of machines.</li>
+<li><strong>Node</strong>: one machine in the group.</li>
+<li><strong>Pod</strong>: the smallest unit it runs. Usually one container.</li>
+<li><strong>Deployment</strong>: your standing order. "Keep three of these running."</li>
+<li><strong>Service</strong>: one stable address in front of a set of pods, so it doesn't matter which copy answers.</li>
+<li><strong>Ingress</strong>: the front door from the internet to your services.</li>
+<li><strong>kubectl</strong>: the command you type to talk to it (say "cube control").</li>
+<li><strong>YAML</strong>: the text format the instructions are written in.</li>
+<li><strong>Helm</strong>: a package manager for Kubernetes apps.</li>
+</ul>
+<p>What it looks like:</p>
+<pre><code class="language-bash">kubectl get nodes                               <span class="cm"># the machines</span>
+kubectl create deployment web --image=nginx --replicas=3
+kubectl get pods                                <span class="cm"># three copies running</span>
+kubectl delete pod &lt;one-of-them&gt;                <span class="cm"># kill one...</span>
+kubectl get pods                                <span class="cm"># ...and it's already replaced</span>
+</code></pre>
+<p>You probably don't need it and that's fine. Kubernetes solves problems that come with many servers and many teams. For a small business, one server running a few containers with Compose does the job with a fraction of the moving parts. Learn it when you're curious or when a job asks for it, and a small single-machine version such as k3s or minikube is enough to practise on an old PC.</p>
+<h3 id="s11-how-the-three-fit-together">How the three fit together</h3>
+<ol>
+<li><strong>Git</strong> holds your code and config, with every change recorded.</li>
+<li><strong>Docker</strong> packs that code into a box that runs anywhere.</li>
+<li><strong>Kubernetes</strong> runs lots of those boxes across lots of machines.</li>
+</ol>
+<p>Most people need Git, plenty need Docker and few need Kubernetes, so start with the first and stop when your problem is solved.</p>
+</div>
+</details>
+
+<details class="panel" id="s12">
+<summary><span class="num">12</span><span class="ttl">Programming languages in plain words: C, Rust, Python, Node.js</span></summary>
+<div class="body">
+<p>You don't need to be a programmer to run Linux. People throw language names around like everyone already knows what they mean, so this section explains them in plain words.</p>
+<h3 id="s12-the-jargon-decoded">The jargon, decoded</h3>
+<ul>
+<li><strong>Source code</strong>: the text a person writes.</li>
+<li><strong>Compiled</strong>: the text is translated once, ahead of time, into a program the processor runs directly. Fast to run, slower to build. C and Rust.</li>
+<li><strong>Interpreted</strong>: another program reads the text and carries it out as it goes. Easy to change and rerun, slower to run. Python and JavaScript.</li>
+<li><strong>Runtime</strong>: that other program. Python needs the Python runtime installed. Node.js <em>is</em> a runtime, for JavaScript.</li>
+<li><strong>Memory management</strong>: every program borrows memory and has to give it back. Who keeps track is the biggest difference between these four.</li>
+<li><strong>Garbage collector</strong>: a helper inside the runtime that gives memory back for you. Convenient, costs some speed.</li>
+<li><strong>Memory safety</strong>: whether the language stops a program from reading or writing memory it should not touch. A large share of serious security bugs come from exactly this.</li>
+<li><strong>Package manager</strong>: the tool that downloads other people's code for yours to use. <code>pip</code> for Python, <code>npm</code> for Node.js, <code>cargo</code> for Rust. C has none of its own so the distro's package manager fills in.</li>
+<li><strong>Dependency</strong>: any piece of other people's code your program needs. Each one is something you now trust.</li>
+</ul>
+<h3 id="s12-the-four-side-by-side">The four, side by side</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>C</th>
+<th>Rust</th>
+<th>Python</th>
+<th>Node.js (JavaScript)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>In one line</td>
+<td>Talks almost directly to the hardware</td>
+<td>As fast as C, with a strict safety inspector</td>
+<td>Reads close to plain English</td>
+<td>The language of web browsers, run on a server</td>
+</tr>
+<tr>
+<td>First released</td>
+<td>1972</td>
+<td>2015</td>
+<td>1991</td>
+<td>2009</td>
+</tr>
+<tr>
+<td>How it runs</td>
+<td>Compiled</td>
+<td>Compiled</td>
+<td>Interpreted</td>
+<td>Interpreted, sped up as it runs</td>
+</tr>
+<tr>
+<td>Speed</td>
+<td>Fastest</td>
+<td>Fastest</td>
+<td>Slow, and usually it doesn't matter</td>
+<td>Medium, strong at handling many connections</td>
+</tr>
+<tr>
+<td>Who manages memory</td>
+<td>You, by hand</td>
+<td>The compiler checks your work before it will build</td>
+<td>Garbage collector</td>
+<td>Garbage collector</td>
+</tr>
+<tr>
+<td>Easy to learn</td>
+<td>Small language, sharp edges</td>
+<td>Hardest of the four</td>
+<td>Easiest</td>
+<td>Easy to start, quirky</td>
+</tr>
+<tr>
+<td>What goes wrong</td>
+<td>Memory bugs that become security holes</td>
+<td>It refuses to build until you satisfy the rules</td>
+<td>Too slow for heavy number work on its own</td>
+<td>Hundreds of small dependencies to trust</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="s12-what-each-is-best-at-and-why">What each is best at, and why</h3>
+<p><strong>C</strong>: operating systems, drivers, firmware, anything on tiny hardware.
+Nothing sits between the code and the machine, so it runs anywhere and wastes nothing. The Linux kernel is C. So is the firmware on most microcontroller boards in section 13, and the engine inside Pi-hole. The downside is the programmer does every safety check by hand and people miss some.</p>
+<p><strong>Rust</strong>: new system software where speed and security both matter.
+It gives C's speed, but the compiler rejects whole categories of memory mistakes before the program ever runs. That's why it exists. RustDesk in section 10 is Rust, and Rust is now accepted in the Linux kernel alongside C. It's hard to learn and slow to build.</p>
+<p><strong>Python</strong>: automation, data work, reports, glue between systems, AI.
+It's quick to write and easy to read back a year later, and almost every data and AI library is built for it. When Python needs speed, it hands the heavy lifting to libraries written in C underneath. The Meshtastic command-line tool and garak in this guide are Python. It's slow at raw number crunching and each project needs its own virtual environment (section 4).</p>
+<p><strong>Node.js</strong>: web servers, APIs, dashboards, real-time features like chat.
+Browsers only run JavaScript, so using it on the server too means one language for the whole web app. It's built to juggle thousands of open connections at once without stalling. The catch is a small project can pull in hundreds of packages, so check what gets installed.</p>
+<h3 id="s12-the-same-job-in-each">The same job in each</h3>
+<p>Print one line:</p>
+<pre><code class="language-c">// C: compile with  gcc hello.c -o hello  then run  ./hello
+#include &lt;stdio.h&gt;
+int main(void) { printf(&quot;Hello\n&quot;); return 0; }
+</code></pre>
+<pre><code class="language-rust">// Rust: compile with  rustc hello.rs  then run  ./hello
+fn main() { println!(&quot;Hello&quot;); }
+</code></pre>
+<pre><code class="language-python"># Python: run with  python hello.py
+print(&quot;Hello&quot;)
+</code></pre>
+<pre><code class="language-javascript">// Node.js: run with  node hello.js
+console.log(&quot;Hello&quot;);
+</code></pre>
+<p>C and Rust produce a standalone program. Python and Node.js need their runtime present to run the file.</p>
+<h3 id="s12-how-to-pick">How to pick</h3>
+<ul>
+<li>Automating a task, cleaning a spreadsheet, calling an API, a one-off report, use <strong>Python</strong></li>
+<li>A website's backend, or anything that lives in a browser, use <strong>Node.js / JavaScript</strong></li>
+<li>Firmware for a microcontroller, or a driver, use <strong>C</strong> (or C++, its larger sibling)</li>
+<li>A new tool that must be fast and will face the internet, use <strong>Rust</strong></li>
+<li>A five-line job on a Linux box, skip all four and write a shell script.</li>
+<li>Not sure, use <strong>Python</strong>. It's the one you will be able to read later.</li>
+</ul>
+<p>When you're looking at someone else's project the language tells you what to check. With C, check that it's still maintained and patched. Rust is usually a good sign for memory safety but still check who maintains it. With Python, look for a pinned list of dependencies. With Node.js, look at how many dependencies it has and whether they're current.</p>
+<p>With an AI assistant doing the typing, writing code in any of these is cheap. Reading it, running it and maintaining it's still on you. Pick the language you can read.</p>
+<p>Not everything is one of these four. Tailscale is written in Go, Android apps in Kotlin or Java, and most Linux glue in shell. The same questions apply: how does it run, who manages memory, and whose code does it depend on.</p>
+</div>
+</details>
+
+<details class="panel" id="s13">
+<summary><span class="num">13</span><span class="ttl">Hands-on hardware to learn with</span></summary>
+<div class="body">
+<p>This is the gear I'd hand anyone who wants to learn. It's all cheap, open and well documented, and each piece teaches you something real and then has a job to do afterwards. Everything here runs open-source firmware and is set up from a Linux machine.</p>
+<h3 id="s13-meshtastic-off-grid-text-and-location-over-radio">Meshtastic: off-grid text and location over radio</h3>
+<p>Meshtastic is open-source firmware that turns small LoRa radio boards into a mesh network. Messages hop from node to node with no cell service, Wi-Fi or internet. No license is needed in most countries, and a node costs about as much as lunch.</p>
+<p>You'll learn radio basics, antennas, mesh routing, encryption keys, flashing firmware.</p>
+<p>People use it for a comms fallback when phones or internet are down, messaging at a site with no coverage, location of vehicles or people across a property, sensor readings from somewhere without power or network.</p>
+<p>Getting going:</p>
+<ol>
+<li>Buy a board in the frequency band for your country. The official device list compares boards from RAK, Heltec, LILYGO, Seeed and others.</li>
+<li>Flash it with the Meshtastic web flasher over USB, then pair with the phone app.</li>
+<li><strong>Set the region before transmitting.</strong> It controls frequency and power limits, and it's the law.</li>
+<li>Attach the antenna before powering on. Transmitting without one can damage the radio.</li>
+</ol>
+<p>From Linux, the Python CLI talks to a node over USB:</p>
+<pre><code class="language-bash">sudo usermod -aG dialout $USER     <span class="cm"># serial port access; log out and back in</span>
+python -m venv .venv &amp;&amp; source .venv/bin/activate
+python -m pip install -U meshtastic
+meshtastic --info
+</code></pre>
+<p>The default channel is public: anyone nearby with a node can read it. For anything that matters, create a private channel with its own key and share the key in person.</p>
+<ul>
+<li><a href="https://meshtastic.org/docs/getting-started/" rel="noopener noreferrer">Getting started</a></li>
+<li><a href="https://meshtastic.org/docs/hardware/devices" rel="noopener noreferrer">Supported devices</a></li>
+</ul>
+<h3 id="s13-m5stack-cardputer-adv-a-pocket-computer-you-program-yourself">M5Stack Cardputer-Adv: a pocket computer you program yourself</h3>
+<p>A card-sized ESP32-S3 computer with a keyboard, a small screen, battery, microSD, infrared, microphone and speaker, at around thirty dollars. Programmable with Arduino, PlatformIO, ESP-IDF or a block-based editor.</p>
+<p>You'll learn microcontrollers, C++ or MicroPython, Wi-Fi and Bluetooth, reading sensors, building a tool you carry and use.</p>
+<p>People use it for a handheld serial terminal for network gear, a Wi-Fi and Bluetooth survey tool for your own premises, a universal IR remote, a data logger, a standalone Meshtastic handset.</p>
+<p>That last one is the pairing worth knowing: with the snap-on LoRa cap (sold together as the Cardputer Mesh Kit, with Meshtastic preloaded) it becomes a mesh radio with its own keyboard and GPS, no phone required.</p>
+<ul>
+<li><a href="https://docs.m5stack.com/en/core/Cardputer-Adv" rel="noopener noreferrer">Cardputer-Adv documentation</a></li>
+<li><a href="https://docs.m5stack.com/en/guide/lora/meshtastic/cardputer_mesh_kit" rel="noopener noreferrer">Cardputer Mesh Kit with Meshtastic</a></li>
+<li><a href="https://meshtastic.org/docs/hardware/devices/m5stack/cardputer/" rel="noopener noreferrer">Meshtastic's page for the kit</a></li>
+</ul>
+<h3 id="s13-other-gear-worth-owning">Other gear worth owning</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>What it teaches</th>
+<th>What it does afterwards</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Any old PC or laptop</td>
+<td>Linux, KVM, networking</td>
+<td>Home or office server, Pi-hole, backups, test lab</td>
+</tr>
+<tr>
+<td>Raspberry Pi (any model)</td>
+<td>Linux on small hardware, GPIO</td>
+<td>Pi-hole, sensors, kiosk display, Meshtastic node</td>
+</tr>
+<tr>
+<td>Bare ESP32 dev board</td>
+<td>Embedded programming from zero</td>
+<td>Wi-Fi sensors, relays, door and temperature monitors</td>
+</tr>
+<tr>
+<td>RTL-SDR USB receiver</td>
+<td>How radio actually works (receive only)</td>
+<td>Weather, aircraft and sensor signals, and checking what your own devices emit</td>
+</tr>
+<tr>
+<td>USB-to-serial adapter</td>
+<td>Console access, boot logs</td>
+<td>Recovering routers and switches that would otherwise be scrap</td>
+</tr>
+<tr>
+<td>Multimeter</td>
+<td>Voltage, continuity, basic diagnosis</td>
+<td>Fixing chargers, cables and battery packs before replacing them</td>
+</tr>
+<tr>
+<td>Logic analyzer with sigrok/PulseView</td>
+<td>Digital protocols (I2C, SPI, UART)</td>
+<td>Debugging any of the above</td>
+</tr>
+</tbody>
+</table></div>
+<p>The serial adapter and the multimeter are the e-waste tools. Most "dead" network gear and small electronics have a fault that those two can find.</p>
+<h3 id="s13-ground-rules">Ground rules</h3>
+<ul>
+<li>Transmit only on bands and power levels legal where you're.</li>
+<li>Scan, probe and test only networks and devices you own or have written permission to test.</li>
+<li>Buy the board with good documentation over the board with better specs.</li>
+<li>Finish one project before you buy the next board.</li>
+</ul>
+</div>
+</details>
+
+<details class="panel" id="s14">
+<summary><span class="num">14</span><span class="ttl">Small business use cases with Claude and FOSS</span></summary>
+<div class="body">
+<p>These are jobs a small company can run on Linux and free software, on hardware it already owns. Where AI helps, Claude does the drafting and a person does the checking. Nothing here needs a developer on staff.</p>
+<p>The same four steps work for all of them:</p>
+<ol>
+<li>Describe the job and the constraint in plain words.</li>
+<li>Ask for the smallest thing that works: one file, standard tools, no extra services.</li>
+<li>Read what comes back. If you can't follow it, ask for a simpler version.</li>
+<li>Run it on test data before real data.</li>
+</ol>
+<h3 id="s14-single-file-internal-tools">Single-file internal tools</h3>
+<p>A customer tracker, a cost tracker, a checklist. One HTML file that opens in a browser, stores data locally, and exports to CSV. There's no server, login or monthly fee and you can read the whole thing top to bottom.</p>
+<p>Good for: a first CRM, recurring vs. one-time cost tracking, route or delivery checklists.
+Limit: data lives in one browser. Export on a schedule, and move to a database when more than one person needs to write.</p>
+<h3 id="s14-a-reporting-database-you-own">A reporting database you own</h3>
+<p>Sales and inventory data copied out of your store or billing platform into PostgreSQL, so reports and forecasts run against your copy instead of the live system.</p>
+<pre><code class="language-bash">sudo dnf install -y postgresql-server
+sudo postgresql-setup --initdb
+sudo systemctl enable --now postgresql
+</code></pre>
+<p>Give reporting tools a read-only role:</p>
+<pre><code class="language-sql">CREATE ROLE reporting LOGIN PASSWORD 'CHANGE_ME';
+GRANT pg_read_all_data TO reporting;
+</code></pre>
+<p>Claude is useful for writing the SQL, explaining a query plan, and building the forecast logic. You check the numbers against a known week before trusting any of it.</p>
+<h3 id="s14-shared-password-vault-for-leadership">Shared password vault for leadership</h3>
+<p>A KeePassXC database in a shared drive folder, passphrase given in person. Covers vendor logins, agency portals, recovery codes. One owner, a short list of who has it, and a note of when the passphrase last changed.</p>
+<h3 id="s14-staff-guides-and-process-documents">Staff guides and process documents</h3>
+<p>Write the guide as HTML, print it to PDF with a headless browser. One command, repeatable, no design software.</p>
+<pre><code class="language-bash">chromium-browser --headless --no-pdf-header-footer --print-to-pdf=guide.pdf guide.html
+</code></pre>
+<p>Good for: 2FA rollout instructions, onboarding sheets, meeting agendas, change notices. Claude drafts it and you cut it down to what staff will read on a phone.</p>
+<h3 id="s14-company-website-on-your-own-server">Company website on your own server</h3>
+<p>Section 9 is the whole recipe: a small VPS, key-only SSH, nginx, a free certificate. A static page has almost nothing to attack.</p>
+<h3 id="s14-code-and-repository-hygiene">Code and repository hygiene</h3>
+<p>If the company has any code at all:</p>
+<ul>
+<li>Repositories live in a company-owned organization, not a contractor's personal account.</li>
+<li>Two people have owner access.</li>
+<li>Dependency alerts turned on.</li>
+<li>Protected main branch, with changes arriving by pull request.</li>
+<li>Offboarding list: remove the user, rotate every token they could see, check app installs and webhooks.</li>
+</ul>
+<h3 id="s14-testing-an-ai-agent-before-trusting-it">Testing an AI agent before trusting it</h3>
+<p>If someone builds an agent that can read mail or touch the store, test a copy of it with hostile prompts first. <code>garak</code> is an open-source scanner for this.</p>
+<pre><code class="language-bash">python -m venv .venv
+source .venv/bin/activate
+python -m pip install -U garak
+python -m garak --version
+</code></pre>
+<p>Point it at a test instance, never production. A normal code scanner won't find prompt injection or an agent with too many permissions.</p>
+<h3 id="s14-local-models-for-sensitive-data">Local models for sensitive data</h3>
+<p>For work you wouldn't send to any outside service, run a model on your own machine so the data never leaves the building. Section 7 shows how to set one up in a few commands and what size your hardware can handle. I keep anything with customer or payroll detail local and send the rest to Claude.</p>
+<h3 id="s14-compliance-and-admin-research">Compliance and admin research</h3>
+<p>State registrations, tax nexus questions, permit renewals, vendor contract review. Claude is good at finding the governing rule and laying out the steps, but the filing itself and anything with legal weight gets checked against the agency's own page or a professional.</p>
+<h3 id="s14-change-control">Change control</h3>
+<p>Even at ten people, write changes down before making them: what, why, who is affected, how to undo it. A weekly review with a simple impact-and-urgency sort keeps tools and automations from piling up unowned. This matters more once AI makes building things cheap.</p>
+</div>
+</details>
+
+<details class="panel" id="s15">
+<summary><span class="num">15</span><span class="ttl">Troubleshooting</span></summary>
+<div class="body">
+<p>Things break. That's normal, and it's usually one of these.</p>
+<h3 id="s15-gnome-keyring-keeps-prompting-or-is-locked-fedora">GNOME keyring keeps prompting or is locked (Fedora)</h3>
+<p>Usually the login password changed and the keyring didn't. Reset it and saved Wi-Fi and app passwords will be asked for again.</p>
+<pre><code class="language-bash">mv ~/.local/share/keyrings/login.keyring ~/.local/share/keyrings/login.keyring.bak
+</code></pre>
+<p>Log out and back in. A new keyring is created with the current password.</p>
+<h3 id="s15-locked-out-of-ssh">Locked out of SSH</h3>
+<p>Use the provider's web console. Remove or fix the drop-in file, then:</p>
+<pre><code class="language-bash">sshd -t &amp;&amp; systemctl reload ssh
+</code></pre>
+<h3 id="s15-address-already-in-use-when-starting-a-web-server">"Address already in use" when starting a web server</h3>
+<p>Something else has the port.</p>
+<pre><code class="language-bash">sudo ss -tlnp | grep -E ':80|:443'
+</code></pre>
+<h3 id="s15-checking-the-firewall">Checking the firewall</h3>
+<pre><code class="language-bash">sudo ufw status numbered           <span class="cm"># Ubuntu</span>
+sudo firewall-cmd --list-all       <span class="cm"># Fedora</span>
+</code></pre>
+<p>Check the provider's panel firewall too. Panel changes can take a few minutes to apply.</p>
+<h3 id="s15-seeing-what-changed-recently">Seeing what changed recently</h3>
+<pre><code class="language-bash">journalctl -p err -b --no-pager | tail -30     <span class="cm"># errors since boot</span>
+sudo dnf history | head                        <span class="cm"># Fedora package changes</span>
+grep &quot; install | upgrade &quot; /var/log/dpkg.log | tail   <span class="cm"># Ubuntu</span>
+</code></pre>
+</div>
+</details>
+
+<details class="panel" id="s16">
+<summary><span class="num">16</span><span class="ttl">Checklists</span></summary>
+<div class="body">
+<p><strong>New laptop</strong></p>
+<ul>
+<li>[ ] Disk encrypted</li>
+<li>[ ] Updates applied</li>
+<li>[ ] Firewall running</li>
+<li>[ ] New SSH key with passphrase</li>
+<li>[ ] Password manager installed, database synced</li>
+<li>[ ] Backup run and one file restored</li>
+</ul>
+<p><strong>New server</strong></p>
+<ul>
+<li>[ ] Key login confirmed before passwords turned off</li>
+<li>[ ] <code>sshd -T</code> shows passwords off</li>
+<li>[ ] Only 22, 80, 443 open, in both firewalls</li>
+<li>[ ] SSH rate-limited</li>
+<li>[ ] Admin panels reachable by tunnel only</li>
+<li>[ ] HTTPS certificate installed</li>
+<li>[ ] Automatic security updates on</li>
+</ul>
+<p><strong>Before publishing or sharing</strong></p>
+<ul>
+<li>[ ] No IPs, hostnames, usernames, account IDs</li>
+<li>[ ] No keys, tokens, passwords in files or git history</li>
+<li>[ ] Metadata stripped from attachments</li>
+</ul>
+<p><strong>Before giving an AI tool access</strong></p>
+<ul>
+<li>[ ] Access is the minimum for the task</li>
+<li>[ ] Token belongs to a company account</li>
+<li>[ ] Tested on a copy first</li>
+<li>[ ] Someone owns turning it off</li>
+</ul>
+</div>
+</details>
+
+<details class="panel" id="s17">
+<summary><span class="num">17</span><span class="ttl">Further reading</span></summary>
+<div class="body">
+<p>When you want to go deeper, these community-run lists are where to look. Check when a list was last updated before you lean on it.</p>
+<p><strong>Linux</strong></p>
+<ul>
+<li><a href="https://github.com/luong-komorebi/Awesome-Linux-Software" rel="noopener noreferrer">Awesome Linux Software</a> - applications and command-line tools by category. Actively maintained.</li>
+<li><a href="https://github.com/inputsh/awesome-linux" rel="noopener noreferrer">awesome-linux</a> - distributions, desktop environments, learning resources. Archived, still a good map.</li>
+</ul>
+<p><strong>FOSS you can run yourself</strong></p>
+<ul>
+<li><a href="https://github.com/awesome-selfhosted/awesome-selfhosted" rel="noopener noreferrer">awesome-selfhosted</a> (<a href="https://awesome-selfhosted.net/" rel="noopener noreferrer">website</a>) - free software network services and web apps for your own server, with license and stack listed for each. Start here before paying per seat for anything.</li>
+</ul>
+<p><strong>KVM and virtualization</strong></p>
+<ul>
+<li><a href="https://github.com/Wenzel/awesome-virtualization" rel="noopener noreferrer">awesome-virtualization</a> - KVM, QEMU and hypervisor documentation, books, courses and papers.</li>
+<li><a href="https://github.com/virt-manager/virt-manager" rel="noopener noreferrer">virt-manager</a> - the standard desktop tool for running KVM virtual machines through libvirt. In every major distro's repo.</li>
+</ul>
+<p>One old machine with KVM can replace several: a test server, a Windows VM for the one app that needs it, a throwaway box for opening files you don't trust.</p>
+<p><strong>OSINT</strong></p>
+<ul>
+<li><a href="https://github.com/jivoi/awesome-osint" rel="noopener noreferrer">awesome-osint</a> - open-source intelligence tools and resources by category.</li>
+</ul>
+<p>Use it on yourself and your own company first. What a stranger can find about you in an hour is your real exposure.</p>
+<p><strong>OPSEC and privacy</strong></p>
+<ul>
+<li><a href="https://github.com/Lissy93/awesome-privacy" rel="noopener noreferrer">awesome-privacy</a> - privacy-respecting software and services by category.</li>
+<li><a href="https://github.com/Lissy93/personal-security-checklist" rel="noopener noreferrer">personal-security-checklist</a> - a long, prioritized checklist for personal digital security.</li>
+<li><a href="https://github.com/RichardLitt/awesome-opsec" rel="noopener noreferrer">awesome-opsec</a> - operational security guides. Small and no longer updated, but the principles hold.</li>
+</ul>
+</div>
+</details>
+
+  <footer>
+    <p>This page loads nothing from other sites and sets no cookies. <a href="https://github.com/JarlJarge/TURBO.io" rel="noopener noreferrer">Read the source</a>.</p>
+  </footer>
+</main>
+
+<aside id="outline" aria-label="In this section" hidden>
+  <p>In this section</p>
+  <ol></ol>
+</aside>
+
+<script src="site.js"></script>
+</body>
+</html>

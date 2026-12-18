@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Nothing on this page loads from another site. No trackers, cookies or analytics. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="{{TAGLINE}}">
+<title>{{TITLE}}</title>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to the guide</a>
+
+<header class="topbar">
+  <button id="menu-btn" type="button" aria-controls="sidebar" aria-expanded="false">Menu</button>
+  <span class="topbar-title">{{TITLE}}</span>
+</header>
+
+<aside id="sidebar" aria-label="Sections">
+  <div class="brand">
+    <p class="brand-kicker">Jarl Jarge's 2027</p>
+    <p class="brand-name">TurboLinux <span>for</span> All</p>
+    <p class="brand-tag">{{TAGLINE}}</p>
+  </div>
+  <nav>
+    <ol>
+{{NAV}}
+    </ol>
+  </nav>
+  <div class="tools">
+    <button id="expand-btn" type="button" aria-pressed="false">Open all sections</button>
+    <a href="{{REPO_URL}}" rel="noopener noreferrer">Source on GitHub</a>
+  </div>
+</aside>
+
+<main id="content">
+  <img class="banner" src="assets/banner.svg" alt="{{TITLE}}: {{TAGLINE}}" width="1200" height="400">
+  <p class="hint">Pick a section from the menu. It opens here and the one you were reading folds away.</p>
+{{PANELS}}
+  <footer>
+    <p>This page loads nothing from other sites and sets no cookies. <a href="{{REPO_URL}}" rel="noopener noreferrer">Read the source</a>.</p>
+  </footer>
+</main>
+
+<aside id="outline" aria-label="In this section" hidden>
+  <p>In this section</p>
+  <ol></ol>
+</aside>
+
+<script src="site.js"></script>
+</body>
+</html>

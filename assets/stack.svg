@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="'DejaVu Sans Mono','Menlo','Consolas','Liberation Mono',monospace" xml:space="preserve" role="img" aria-label="from bare metal to you">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7d8b9c"/></marker></defs>
+<rect x="1" y="1" width="1198" height="638" rx="14" fill="#0b0f14" stroke="#2a3a50" stroke-width="2"/>
+<path d="M1,38 L1,15 Q1,1 15,1 L1185,1 Q1199,1 1199,15 L1199,38 z" fill="#182230"/>
+<circle cx="24" cy="20" r="6" fill="#ff5d73"/><circle cx="46" cy="20" r="6" fill="#ffb703"/><circle cx="68" cy="20" r="6" fill="#3ddc84"/>
+<text x="600.0" y="25" font-size="15" fill="#7d8b9c" text-anchor="middle" font-weight="normal">from bare metal to you</text>
+<rect x="250" y="70" width="560" height="54" rx="8" fill="#111821" stroke="#4cc9f0" stroke-width="1.5" />
+<text x="270" y="103" font-size="20" fill="#4cc9f0" text-anchor="start" font-weight="bold">You</text>
+<text x="790" y="103" font-size="15" fill="#7d8b9c" text-anchor="end" font-weight="normal">the person at the keyboard</text>
+<rect x="250" y="134" width="560" height="54" rx="8" fill="#111821" stroke="#4cc9f0" stroke-width="1.5" />
+<text x="270" y="167" font-size="20" fill="#4cc9f0" text-anchor="start" font-weight="bold">Your programs</text>
+<text x="790" y="167" font-size="15" fill="#7d8b9c" text-anchor="end" font-weight="normal">browser, terminal, editor</text>
+<rect x="250" y="198" width="560" height="54" rx="8" fill="#111821" stroke="#4cc9f0" stroke-width="1.5" />
+<text x="270" y="231" font-size="20" fill="#4cc9f0" text-anchor="start" font-weight="bold">System services</text>
+<text x="790" y="231" font-size="15" fill="#7d8b9c" text-anchor="end" font-weight="normal">network, sound, logins</text>
+<rect x="250" y="262" width="560" height="54" rx="8" fill="#111821" stroke="#4cc9f0" stroke-width="1.5" />
+<text x="270" y="295" font-size="20" fill="#4cc9f0" text-anchor="start" font-weight="bold">systemd</text>
+<text x="790" y="295" font-size="15" fill="#7d8b9c" text-anchor="end" font-weight="normal">starts and watches everything</text>
+<rect x="250" y="326" width="560" height="54" rx="8" fill="#2a2206" stroke="#ffb703" stroke-width="2.5" />
+<text x="270" y="359" font-size="20" fill="#ffb703" text-anchor="start" font-weight="bold">KERNEL</text>
+<text x="790" y="359" font-size="15" fill="#d7e0ea" text-anchor="end" font-weight="normal">the only software that touches hardware</text>
+<rect x="250" y="390" width="560" height="54" rx="8" fill="#111821" stroke="#7d8b9c" stroke-width="1.5" />
+<text x="270" y="423" font-size="20" fill="#7d8b9c" text-anchor="start" font-weight="bold">Bootloader (GRUB)</text>
+<text x="790" y="423" font-size="15" fill="#7d8b9c" text-anchor="end" font-weight="normal">finds the kernel and starts it</text>
+<rect x="250" y="454" width="560" height="54" rx="8" fill="#111821" stroke="#7d8b9c" stroke-width="1.5" />
+<text x="270" y="487" font-size="20" fill="#7d8b9c" text-anchor="start" font-weight="bold">Firmware (UEFI)</text>
+<text x="790" y="487" font-size="15" fill="#7d8b9c" text-anchor="end" font-weight="normal">wakes the hardware up</text>
+<rect x="250" y="518" width="560" height="54" rx="8" fill="#111821" stroke="#3ddc84" stroke-width="1.5" />
+<text x="270" y="551" font-size="20" fill="#3ddc84" text-anchor="start" font-weight="bold">Hardware</text>
+<text x="790" y="551" font-size="15" fill="#7d8b9c" text-anchor="end" font-weight="normal">CPU, memory, disk, network card</text>
+<line x1="225" y1="74" x2="225" y2="312" stroke="#4cc9f0" stroke-width="3" /><line x1="225" y1="74" x2="236" y2="74" stroke="#4cc9f0" stroke-width="3" /><line x1="225" y1="312" x2="236" y2="312" stroke="#4cc9f0" stroke-width="3" /><text x="210" y="199.0" font-size="15" fill="#4cc9f0" text-anchor="end" font-weight="bold">USER SPACE</text>
+<line x1="225" y1="330" x2="225" y2="376" stroke="#ffb703" stroke-width="3" /><line x1="225" y1="330" x2="236" y2="330" stroke="#ffb703" stroke-width="3" /><line x1="225" y1="376" x2="236" y2="376" stroke="#ffb703" stroke-width="3" /><text x="210" y="359.0" font-size="15" fill="#ffb703" text-anchor="end" font-weight="bold">KERNEL SPACE</text>
+<line x1="225" y1="394" x2="225" y2="504" stroke="#7d8b9c" stroke-width="3" /><line x1="225" y1="394" x2="236" y2="394" stroke="#7d8b9c" stroke-width="3" /><line x1="225" y1="504" x2="236" y2="504" stroke="#7d8b9c" stroke-width="3" /><text x="210" y="455.0" font-size="15" fill="#7d8b9c" text-anchor="end" font-weight="bold">BOOT</text>
+<line x1="225" y1="522" x2="225" y2="568" stroke="#3ddc84" stroke-width="3" /><line x1="225" y1="522" x2="236" y2="522" stroke="#3ddc84" stroke-width="3" /><line x1="225" y1="568" x2="236" y2="568" stroke="#3ddc84" stroke-width="3" /><text x="210" y="551.0" font-size="15" fill="#3ddc84" text-anchor="end" font-weight="bold">BARE METAL</text>
+<path d="M818,161.0 C900,161.0 900,341.0 822,341.0" fill="none" stroke="#7d8b9c" stroke-width="2" marker-end="url(#a)"/>
+<path d="M822,365.0 C960,365.0 960,177.0 818,177.0" fill="none" stroke="#7d8b9c" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<text x="900" y="170" font-size="17" fill="#d7e0ea" text-anchor="start" font-weight="bold">system call</text>
+<text x="900" y="194" font-size="15" fill="#7d8b9c" text-anchor="start" font-weight="normal">&quot;can I read this file?&quot;</text>
+<text x="978" y="300" font-size="17" fill="#ffb703" text-anchor="start" font-weight="bold">yes or no</text>
+<text x="978" y="324" font-size="15" fill="#7d8b9c" text-anchor="start" font-weight="normal">checked against</text>
+<text x="978" y="344" font-size="15" fill="#7d8b9c" text-anchor="start" font-weight="normal">user + permissions</text>
+<text x="600" y="604" font-size="16" fill="#7d8b9c" text-anchor="middle" font-weight="normal">Every layer only talks to the one next to it. Power on starts at the bottom.</text>
+</svg>

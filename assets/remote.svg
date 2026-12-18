@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="1200" height="480" font-family="'DejaVu Sans Mono','Menlo','Consolas','Liberation Mono',monospace" xml:space="preserve" role="img" aria-label="remote access with no open ports">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7d8b9c"/></marker></defs>
+<rect x="1" y="1" width="1198" height="478" rx="14" fill="#0b0f14" stroke="#2a3a50" stroke-width="2"/>
+<path d="M1,38 L1,15 Q1,1 15,1 L1185,1 Q1199,1 1199,15 L1199,38 z" fill="#182230"/>
+<circle cx="24" cy="20" r="6" fill="#ff5d73"/><circle cx="46" cy="20" r="6" fill="#ffb703"/><circle cx="68" cy="20" r="6" fill="#3ddc84"/>
+<text x="600.0" y="25" font-size="15" fill="#7d8b9c" text-anchor="middle" font-weight="normal">remote access with no open ports</text>
+<rect x="60" y="190" width="270" height="170" rx="10" fill="#111821" stroke="#4cc9f0" stroke-width="2" />
+<text x="195" y="232" font-size="21" fill="#4cc9f0" text-anchor="middle" font-weight="bold">You, anywhere</text>
+<text x="195" y="262" font-size="16" fill="#7d8b9c" text-anchor="middle" font-weight="normal">laptop or phone</text>
+<text x="195" y="330" font-size="20" fill="#d7e0ea" text-anchor="middle" font-weight="normal">100.x.x.1</text>
+<rect x="870" y="190" width="270" height="170" rx="10" fill="#111821" stroke="#3ddc84" stroke-width="2" />
+<text x="1005" y="232" font-size="21" fill="#3ddc84" text-anchor="middle" font-weight="bold">Your machine</text>
+<text x="1005" y="262" font-size="16" fill="#7d8b9c" text-anchor="middle" font-weight="normal">at home or the office</text>
+<text x="1005" y="330" font-size="20" fill="#d7e0ea" text-anchor="middle" font-weight="normal">100.x.x.2</text>
+<rect x="330" y="238" width="540" height="74" rx="37" fill="#12202a" stroke="#4cc9f0" stroke-width="2" />
+<text x="600" y="264" font-size="16" fill="#4cc9f0" text-anchor="middle" font-weight="normal">Tailscale private network (encrypted)</text>
+<line x1="360" y1="282" x2="840" y2="282" stroke="#ffb703" stroke-width="4" stroke-dasharray="14 8"/>
+<text x="600" y="302" font-size="15" fill="#ffb703" text-anchor="middle" font-weight="normal">RustDesk: screen, keyboard, mouse</text>
+<rect x="380" y="70" width="440" height="96" rx="12" fill="#111821" stroke="#ff5d73" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="600" y="108" font-size="20" fill="#ff5d73" text-anchor="middle" font-weight="bold">The public internet</text>
+<text x="600" y="140" font-size="17" fill="#d7e0ea" text-anchor="middle" font-weight="normal">ports opened to it: 0</text>
+<text x="600" y="400" font-size="16" fill="#7d8b9c" text-anchor="middle" font-weight="normal">No port forwarding and no router changes. Your key gets you in, your address doesn&#x27;t matter.</text>
+<text x="195" y="440" font-size="15" fill="#7d8b9c" text-anchor="middle" font-weight="normal">coffee shop, hotel, phone hotspot</text>
+<text x="1005" y="440" font-size="15" fill="#7d8b9c" text-anchor="middle" font-weight="normal">old PC, server, family laptop</text>
+</svg>

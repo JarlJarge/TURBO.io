@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" font-family="'DejaVu Sans Mono','Menlo','Consolas','Liberation Mono',monospace" xml:space="preserve" role="img" aria-label="git, docker and kubernetes">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7d8b9c"/></marker></defs>
+<rect x="1" y="1" width="1198" height="518" rx="14" fill="#0b0f14" stroke="#2a3a50" stroke-width="2"/>
+<path d="M1,38 L1,15 Q1,1 15,1 L1185,1 Q1199,1 1199,15 L1199,38 z" fill="#182230"/>
+<circle cx="24" cy="20" r="6" fill="#ff5d73"/><circle cx="46" cy="20" r="6" fill="#ffb703"/><circle cx="68" cy="20" r="6" fill="#3ddc84"/>
+<text x="600.0" y="25" font-size="15" fill="#7d8b9c" text-anchor="middle" font-weight="normal">git, docker and kubernetes</text>
+<rect x="45" y="62" width="355" height="400" rx="10" fill="#111821" stroke="#3ddc84" stroke-width="2" />
+<text x="67" y="100" font-size="24" fill="#3ddc84" text-anchor="start" font-weight="bold">GIT</text>
+<text x="67" y="126" font-size="15" fill="#7d8b9c" text-anchor="start" font-weight="normal">an undo button with a memory</text>
+<rect x="422" y="62" width="355" height="400" rx="10" fill="#111821" stroke="#4cc9f0" stroke-width="2" />
+<text x="444" y="100" font-size="24" fill="#4cc9f0" text-anchor="start" font-weight="bold">DOCKER</text>
+<text x="444" y="126" font-size="15" fill="#7d8b9c" text-anchor="start" font-weight="normal">an app packed with all it needs</text>
+<rect x="799" y="62" width="355" height="400" rx="10" fill="#111821" stroke="#b388ff" stroke-width="2" />
+<text x="821" y="100" font-size="24" fill="#b388ff" text-anchor="start" font-weight="bold">KUBERNETES</text>
+<text x="821" y="126" font-size="15" fill="#7d8b9c" text-anchor="start" font-weight="normal">a manager for lots of containers</text>
+<line x1="85" y1="250" x2="360" y2="250" stroke="#3ddc84" stroke-width="3" />
+<circle cx="95" cy="250" r="12" fill="#0b0f14" stroke="#3ddc84" stroke-width="3"/>
+<circle cx="180" cy="250" r="12" fill="#0b0f14" stroke="#3ddc84" stroke-width="3"/>
+<circle cx="265" cy="250" r="12" fill="#0b0f14" stroke="#3ddc84" stroke-width="3"/>
+<circle cx="350" cy="250" r="12" fill="#0b0f14" stroke="#3ddc84" stroke-width="3"/>
+<path d="M180,250 C205,190 235,190 265,190 L307,190" fill="none" stroke="#ffb703" stroke-width="3"/>
+<circle cx="265" cy="190" r="10" fill="#0b0f14" stroke="#ffb703" stroke-width="3"/>
+<circle cx="307" cy="190" r="10" fill="#0b0f14" stroke="#ffb703" stroke-width="3"/>
+<text x="95" y="292" font-size="15" fill="#3ddc84" text-anchor="start" font-weight="normal">commit = a save point</text>
+<text x="95" y="170" font-size="15" fill="#ffb703" text-anchor="start" font-weight="normal">branch = try it safely</text>
+<text x="67" y="360" font-size="16" fill="#d7e0ea" text-anchor="start" font-weight="normal">Go back to any point.</text>
+<text x="67" y="386" font-size="16" fill="#d7e0ea" text-anchor="start" font-weight="normal">See what changed and who</text>
+<text x="67" y="412" font-size="16" fill="#d7e0ea" text-anchor="start" font-weight="normal">changed it.</text>
+<rect x="492" y="160" width="215" height="150" rx="6" fill="#0e1a22" stroke="#4cc9f0" stroke-width="3" />
+<rect x="508" y="174" width="183" height="34" rx="4" fill="#111821" stroke="#2a3a50" stroke-width="1" />
+<text x="599" y="197" font-size="15" fill="#d7e0ea" text-anchor="middle" font-weight="normal">the app</text>
+<rect x="508" y="218" width="183" height="34" rx="4" fill="#111821" stroke="#2a3a50" stroke-width="1" />
+<text x="599" y="241" font-size="15" fill="#7d8b9c" text-anchor="middle" font-weight="normal">its libraries</text>
+<rect x="508" y="262" width="183" height="34" rx="4" fill="#111821" stroke="#2a3a50" stroke-width="1" />
+<text x="599" y="285" font-size="15" fill="#7d8b9c" text-anchor="middle" font-weight="normal">its settings</text>
+<text x="599" y="150" font-size="15" fill="#4cc9f0" text-anchor="middle" font-weight="normal">one sealed box</text>
+<text x="444" y="360" font-size="16" fill="#d7e0ea" text-anchor="start" font-weight="normal">Runs the same on your laptop,</text>
+<text x="444" y="386" font-size="16" fill="#d7e0ea" text-anchor="start" font-weight="normal">your server and anyone</text>
+<text x="444" y="412" font-size="16" fill="#d7e0ea" text-anchor="start" font-weight="normal">else&#x27;s machine.</text>
+<rect x="821" y="160" width="96" height="150" rx="6" fill="#141024" stroke="#b388ff" stroke-width="1.5" />
+<text x="869" y="330" font-size="13" fill="#7d8b9c" text-anchor="middle" font-weight="normal">machine 1</text>
+<rect x="835" y="172" width="68" height="34" rx="4" fill="#0e1a22" stroke="#4cc9f0" stroke-width="2" />
+<rect x="835" y="216" width="68" height="34" rx="4" fill="#0e1a22" stroke="#4cc9f0" stroke-width="2" />
+<rect x="835" y="260" width="68" height="34" rx="4" fill="#0e1a22" stroke="#4cc9f0" stroke-width="2" />
+<rect x="929" y="160" width="96" height="150" rx="6" fill="#141024" stroke="#b388ff" stroke-width="1.5" />
+<text x="977" y="330" font-size="13" fill="#7d8b9c" text-anchor="middle" font-weight="normal">machine 2</text>
+<rect x="943" y="172" width="68" height="34" rx="4" fill="#0e1a22" stroke="#4cc9f0" stroke-width="2" />
+<rect x="943" y="216" width="68" height="34" rx="4" fill="#0e1a22" stroke="#ff5d73" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="963" y1="224" x2="991" y2="242" stroke="#ff5d73" stroke-width="3" />
+<line x1="991" y1="224" x2="963" y2="242" stroke="#ff5d73" stroke-width="3" />
+<rect x="943" y="260" width="68" height="34" rx="4" fill="#0e1a22" stroke="#4cc9f0" stroke-width="2" />
+<rect x="1037" y="160" width="96" height="150" rx="6" fill="#141024" stroke="#b388ff" stroke-width="1.5" />
+<text x="1085" y="330" font-size="13" fill="#7d8b9c" text-anchor="middle" font-weight="normal">machine 3</text>
+<rect x="1051" y="172" width="68" height="34" rx="4" fill="#0e1a22" stroke="#4cc9f0" stroke-width="2" />
+<rect x="1051" y="216" width="68" height="34" rx="4" fill="#0e1a22" stroke="#4cc9f0" stroke-width="2" />
+<rect x="1051" y="260" width="68" height="34" rx="4" fill="#0e1a22" stroke="#3ddc84" stroke-width="2" />
+<text x="1085" y="283" font-size="13" fill="#3ddc84" text-anchor="middle" font-weight="normal">new</text>
+<text x="977" y="150" font-size="15" fill="#b388ff" text-anchor="middle" font-weight="normal">one dies, another starts</text>
+<text x="821" y="360" font-size="16" fill="#d7e0ea" text-anchor="start" font-weight="normal">You say how many copies.</text>
+<text x="821" y="386" font-size="16" fill="#d7e0ea" text-anchor="start" font-weight="normal">It keeps that many running</text>
+<text x="821" y="412" font-size="16" fill="#d7e0ea" text-anchor="start" font-weight="normal">across all your machines.</text>
+<text x="600" y="492" font-size="16" fill="#7d8b9c" text-anchor="middle" font-weight="normal">Most people need Git, plenty need Docker, few need Kubernetes.</text>
+</svg>

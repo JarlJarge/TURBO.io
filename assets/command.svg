@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 490" width="1200" height="490" font-family="'DejaVu Sans Mono','Menlo','Consolas','Liberation Mono',monospace" xml:space="preserve" role="img" aria-label="how to read a command">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7d8b9c"/></marker></defs>
+<rect x="1" y="1" width="1198" height="488" rx="14" fill="#0b0f14" stroke="#2a3a50" stroke-width="2"/>
+<path d="M1,38 L1,15 Q1,1 15,1 L1185,1 Q1199,1 1199,15 L1199,38 z" fill="#182230"/>
+<circle cx="24" cy="20" r="6" fill="#ff5d73"/><circle cx="46" cy="20" r="6" fill="#ffb703"/><circle cx="68" cy="20" r="6" fill="#3ddc84"/>
+<text x="600.0" y="25" font-size="15" fill="#7d8b9c" text-anchor="middle" font-weight="normal">how to read a command</text>
+<text x="60" y="84" font-size="19" fill="#d7e0ea" text-anchor="start" font-weight="bold">One command, piece by piece</text>
+<text x="110" y="170" font-size="52" font-weight="bold" fill="#ffb703" textLength="124.8" lengthAdjust="spacingAndGlyphs">sudo</text>
+<line x1="110" y1="188" x2="234.8" y2="188" stroke="#ffb703" stroke-width="4" />
+<text x="172.4" y="216" font-size="15" fill="#ffb703" text-anchor="middle" font-weight="bold">run as</text>
+<text x="172.4" y="236" font-size="15" fill="#7d8b9c" text-anchor="middle" font-weight="normal">administrator</text>
+<text x="284.72" y="170" font-size="52" font-weight="bold" fill="#3ddc84" textLength="93.6" lengthAdjust="spacingAndGlyphs">dnf</text>
+<line x1="284.72" y1="188" x2="378.32000000000005" y2="188" stroke="#3ddc84" stroke-width="4" />
+<text x="331.52000000000004" y="216" font-size="15" fill="#3ddc84" text-anchor="middle" font-weight="bold">the program</text>
+<text x="331.52000000000004" y="236" font-size="15" fill="#7d8b9c" text-anchor="middle" font-weight="normal">(package manager)</text>
+<text x="428.24" y="170" font-size="52" font-weight="bold" fill="#4cc9f0" textLength="218.4" lengthAdjust="spacingAndGlyphs">install</text>
+<line x1="428.24" y1="188" x2="646.64" y2="188" stroke="#4cc9f0" stroke-width="4" />
+<text x="537.44" y="216" font-size="15" fill="#4cc9f0" text-anchor="middle" font-weight="bold">what you want</text>
+<text x="537.44" y="236" font-size="15" fill="#7d8b9c" text-anchor="middle" font-weight="normal">it to do</text>
+<text x="696.56" y="170" font-size="52" font-weight="bold" fill="#b388ff" textLength="62.4" lengthAdjust="spacingAndGlyphs">-y</text>
+<line x1="696.56" y1="188" x2="758.9599999999999" y2="188" stroke="#b388ff" stroke-width="4" />
+<text x="727.76" y="216" font-size="15" fill="#b388ff" text-anchor="middle" font-weight="bold">an option:</text>
+<text x="727.76" y="236" font-size="15" fill="#7d8b9c" text-anchor="middle" font-weight="normal">answer yes</text>
+<text x="808.8799999999999" y="170" font-size="52" font-weight="bold" fill="#d7e0ea" textLength="280.8" lengthAdjust="spacingAndGlyphs">keepassxc</text>
+<line x1="808.8799999999999" y1="188" x2="1089.6799999999998" y2="188" stroke="#d7e0ea" stroke-width="4" />
+<text x="949.2799999999999" y="216" font-size="15" fill="#d7e0ea" text-anchor="middle" font-weight="bold">the thing to</text>
+<text x="949.2799999999999" y="236" font-size="15" fill="#7d8b9c" text-anchor="middle" font-weight="normal">do it to</text>
+<rect x="60" y="270" width="1080" height="190" rx="10" fill="#111821" stroke="#2a3a50" stroke-width="1.5" />
+<text x="90" y="308" font-size="19" fill="#d7e0ea" text-anchor="start" font-weight="bold">Joining commands with a pipe</text>
+<text x="110" y="372" font-size="40" font-weight="bold"><tspan fill="#3ddc84">ss -tlnp</tspan><tspan fill="#ffb703">  |  </tspan><tspan fill="#4cc9f0">grep 443</tspan></text>
+<line x1="110" y1="388" x2="302" y2="388" stroke="#3ddc84" stroke-width="3" />
+<text x="206" y="414" font-size="15" fill="#3ddc84" text-anchor="middle" font-weight="normal">list every open port</text>
+<line x1="424" y1="388" x2="616" y2="388" stroke="#4cc9f0" stroke-width="3" />
+<text x="520" y="414" font-size="15" fill="#4cc9f0" text-anchor="middle" font-weight="normal">keep lines with 443</text>
+<text x="363" y="436" font-size="15" fill="#ffb703" text-anchor="middle" font-weight="normal">|  hands the output on</text>
+<text x="700" y="350" font-size="16" fill="#d7e0ea" text-anchor="start" font-weight="normal">Left side makes a long list.</text>
+<text x="700" y="376" font-size="16" fill="#d7e0ea" text-anchor="start" font-weight="normal">The pipe passes it along.</text>
+<text x="700" y="402" font-size="16" fill="#d7e0ea" text-anchor="start" font-weight="normal">Right side keeps what you asked for.</text>
+<text x="700" y="436" font-size="15" fill="#7d8b9c" text-anchor="start" font-weight="normal">Small tools, chained together.</text>
+</svg>
