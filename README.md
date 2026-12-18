@@ -16,7 +16,7 @@ It covers a daily desktop, a small server, and running a small business on free 
 
 You don't have to read it in order and you don't need to know how to code. Jump to whatever solves today's problem. Back up first and there's nothing in here you can't undo.
 
-### Why should I listen to this Bozo, you may ask yourself?
+### Why should I listen to this Bozo? ...you may wonder
 
 Because I care about four things, and every section in here serves at least one of them.
 
